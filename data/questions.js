@@ -3025,7 +3025,7 @@ window.QUIZ_BANK = {
         "7"
       ],
       "answer": "5",
-      "hint": "손가락으로 사과를 하나씩 짚으며 1, 2, 3, 4, 5 세어 보세요!",
+      "hint": "손가락으로 사과를 하나씩 짚으며 '하나, 둘…' 소리 내어 세어 보세요.",
       "ttsKo": "사과 개수를 세어 보세요!\n🍎 🍎 🍎 🍎 🍎",
       "ttsEn": ""
     },
@@ -3045,7 +3045,7 @@ window.QUIZ_BANK = {
         "9"
       ],
       "answer": "7",
-      "hint": "별이 다섯 개에 두 개 더 있으니 7개예요!",
+      "hint": "별을 다섯 개까지 먼저 세고, 남은 별을 이어서 세어 보세요.",
       "ttsKo": "별은 모두 몇 개일까요?\n⭐ ⭐ ⭐ ⭐ ⭐ ⭐ ⭐",
       "ttsEn": ""
     },
@@ -3065,7 +3065,7 @@ window.QUIZ_BANK = {
         "10"
       ],
       "answer": "0",
-      "hint": "하나도 없는 것은 숫자 '0(영)'으로 나타내요!",
+      "hint": "접시에 아무것도 없을 때는 어떤 숫자로 나타내는지 떠올려 보세요.",
       "ttsKo": "아무것도 없는 빈 접시의 개수를 숫자로 쓰면 무엇일까요?",
       "ttsEn": ""
     },
@@ -3085,7 +3085,7 @@ window.QUIZ_BANK = {
         "9"
       ],
       "answer": "6",
-      "hint": "5보다 1 큰 수이자 7 바로 앞의 수는 6이에요!",
+      "hint": "빈칸 바로 앞의 수와 바로 뒤의 수를 보고 그 사이에 올 수를 찾아요.",
       "ttsKo": "수 띠에서 빈칸(?)에 들어갈 알맞은 숫자는 무엇일까요?",
       "ttsEn": "",
       "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 68\" role=\"img\" aria-label=\"1부터 9까지의 수 띠\"><rect x=\"4\" y=\"4\" width=\"372\" height=\"60\" rx=\"14\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><rect x=\"14\" y=\"18\" width=\"39\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#232538\" stroke-width=\"2\"/><text x=\"33.5\" y=\"44\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"900\" fill=\"#64748B\">1</text><rect x=\"53\" y=\"18\" width=\"39\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#232538\" stroke-width=\"2\"/><text x=\"72.5\" y=\"44\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"900\" fill=\"#64748B\">2</text><rect x=\"92\" y=\"18\" width=\"39\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#232538\" stroke-width=\"2\"/><text x=\"111.5\" y=\"44\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"900\" fill=\"#64748B\">3</text><rect x=\"131\" y=\"18\" width=\"39\" height=\"40\" rx=\"6\" fill=\"#74C0FC\" stroke=\"#232538\" stroke-width=\"2.8\"/><text x=\"150.5\" y=\"44\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"900\" fill=\"#0B3C5D\">4</text><circle cx=\"150.5\" cy=\"11\" r=\"4.2\" fill=\"#FF6B6B\" stroke=\"#232538\" stroke-width=\"1.5\"/><rect x=\"170\" y=\"18\" width=\"39\" height=\"40\" rx=\"6\" fill=\"#74C0FC\" stroke=\"#232538\" stroke-width=\"2.8\"/><text x=\"189.5\" y=\"44\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"900\" fill=\"#0B3C5D\">5</text><circle cx=\"189.5\" cy=\"11\" r=\"4.2\" fill=\"#FF6B6B\" stroke=\"#232538\" stroke-width=\"1.5\"/><rect x=\"209\" y=\"18\" width=\"39\" height=\"40\" rx=\"6\" fill=\"#FFD43B\" stroke=\"#232538\" stroke-width=\"2.8\"/><text x=\"228.5\" y=\"44\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"900\" fill=\"#D9480F\">?</text><rect x=\"248\" y=\"18\" width=\"39\" height=\"40\" rx=\"6\" fill=\"#74C0FC\" stroke=\"#232538\" stroke-width=\"2.8\"/><text x=\"267.5\" y=\"44\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"900\" fill=\"#0B3C5D\">7</text><circle cx=\"267.5\" cy=\"11\" r=\"4.2\" fill=\"#FF6B6B\" stroke=\"#232538\" stroke-width=\"1.5\"/><rect x=\"287\" y=\"18\" width=\"39\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#232538\" stroke-width=\"2\"/><text x=\"306.5\" y=\"44\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"900\" fill=\"#64748B\">8</text><rect x=\"326\" y=\"18\" width=\"39\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#232538\" stroke-width=\"2\"/><text x=\"345.5\" y=\"44\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"900\" fill=\"#64748B\">9</text></svg>"
@@ -3106,7 +3106,7 @@ window.QUIZ_BANK = {
         "4"
       ],
       "answer": "9",
-      "hint": "수 띠에서 가장 오른쪽에 색칠된 숫자 9가 제일 큰 수예요!",
+      "hint": "수 띠에서는 오른쪽으로 갈수록 수가 커져요. 색칠된 수 가운데 가장 오른쪽에 있는 것을 찾아요.",
       "ttsKo": "수 띠에 색칠된 숫자(4, 6, 8, 9) 중에서 가장 큰 수는 무엇일까요?",
       "ttsEn": "",
       "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 68\" role=\"img\" aria-label=\"1부터 9까지의 수 띠\"><rect x=\"4\" y=\"4\" width=\"372\" height=\"60\" rx=\"14\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><rect x=\"14\" y=\"18\" width=\"39\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#232538\" stroke-width=\"2\"/><text x=\"33.5\" y=\"44\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"900\" fill=\"#64748B\">1</text><rect x=\"53\" y=\"18\" width=\"39\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#232538\" stroke-width=\"2\"/><text x=\"72.5\" y=\"44\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"900\" fill=\"#64748B\">2</text><rect x=\"92\" y=\"18\" width=\"39\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#232538\" stroke-width=\"2\"/><text x=\"111.5\" y=\"44\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"900\" fill=\"#64748B\">3</text><rect x=\"131\" y=\"18\" width=\"39\" height=\"40\" rx=\"6\" fill=\"#74C0FC\" stroke=\"#232538\" stroke-width=\"2.8\"/><text x=\"150.5\" y=\"44\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"900\" fill=\"#0B3C5D\">4</text><circle cx=\"150.5\" cy=\"11\" r=\"4.2\" fill=\"#FF6B6B\" stroke=\"#232538\" stroke-width=\"1.5\"/><rect x=\"170\" y=\"18\" width=\"39\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#232538\" stroke-width=\"2\"/><text x=\"189.5\" y=\"44\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"900\" fill=\"#64748B\">5</text><rect x=\"209\" y=\"18\" width=\"39\" height=\"40\" rx=\"6\" fill=\"#74C0FC\" stroke=\"#232538\" stroke-width=\"2.8\"/><text x=\"228.5\" y=\"44\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"900\" fill=\"#0B3C5D\">6</text><circle cx=\"228.5\" cy=\"11\" r=\"4.2\" fill=\"#FF6B6B\" stroke=\"#232538\" stroke-width=\"1.5\"/><rect x=\"248\" y=\"18\" width=\"39\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#232538\" stroke-width=\"2\"/><text x=\"267.5\" y=\"44\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"900\" fill=\"#64748B\">7</text><rect x=\"287\" y=\"18\" width=\"39\" height=\"40\" rx=\"6\" fill=\"#74C0FC\" stroke=\"#232538\" stroke-width=\"2.8\"/><text x=\"306.5\" y=\"44\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"900\" fill=\"#0B3C5D\">8</text><circle cx=\"306.5\" cy=\"11\" r=\"4.2\" fill=\"#FF6B6B\" stroke=\"#232538\" stroke-width=\"1.5\"/><rect x=\"326\" y=\"18\" width=\"39\" height=\"40\" rx=\"6\" fill=\"#74C0FC\" stroke=\"#232538\" stroke-width=\"2.8\"/><text x=\"345.5\" y=\"44\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"900\" fill=\"#0B3C5D\">9</text><circle cx=\"345.5\" cy=\"11\" r=\"4.2\" fill=\"#FF6B6B\" stroke=\"#232538\" stroke-width=\"1.5\"/></svg>"
@@ -3127,7 +3127,7 @@ window.QUIZ_BANK = {
         "9"
       ],
       "answer": "2",
-      "hint": "수 띠에서 가장 왼쪽에 색칠된 숫자 2가 제일 작은 수예요!",
+      "hint": "수 띠에서는 왼쪽으로 갈수록 수가 작아져요. 색칠된 수 가운데 가장 왼쪽에 있는 것을 찾아요.",
       "ttsKo": "수 띠에 색칠된 숫자(2, 5, 7, 9) 중에서 가장 작은 수는 무엇일까요?",
       "ttsEn": "",
       "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 68\" role=\"img\" aria-label=\"1부터 9까지의 수 띠\"><rect x=\"4\" y=\"4\" width=\"372\" height=\"60\" rx=\"14\" fill=\"#F8FAFC\" stroke=\"#CBD5E1\" stroke-width=\"1.5\"/><rect x=\"14\" y=\"18\" width=\"39\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#232538\" stroke-width=\"2\"/><text x=\"33.5\" y=\"44\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"900\" fill=\"#64748B\">1</text><rect x=\"53\" y=\"18\" width=\"39\" height=\"40\" rx=\"6\" fill=\"#74C0FC\" stroke=\"#232538\" stroke-width=\"2.8\"/><text x=\"72.5\" y=\"44\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"900\" fill=\"#0B3C5D\">2</text><circle cx=\"72.5\" cy=\"11\" r=\"4.2\" fill=\"#FF6B6B\" stroke=\"#232538\" stroke-width=\"1.5\"/><rect x=\"92\" y=\"18\" width=\"39\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#232538\" stroke-width=\"2\"/><text x=\"111.5\" y=\"44\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"900\" fill=\"#64748B\">3</text><rect x=\"131\" y=\"18\" width=\"39\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#232538\" stroke-width=\"2\"/><text x=\"150.5\" y=\"44\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"900\" fill=\"#64748B\">4</text><rect x=\"170\" y=\"18\" width=\"39\" height=\"40\" rx=\"6\" fill=\"#74C0FC\" stroke=\"#232538\" stroke-width=\"2.8\"/><text x=\"189.5\" y=\"44\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"900\" fill=\"#0B3C5D\">5</text><circle cx=\"189.5\" cy=\"11\" r=\"4.2\" fill=\"#FF6B6B\" stroke=\"#232538\" stroke-width=\"1.5\"/><rect x=\"209\" y=\"18\" width=\"39\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#232538\" stroke-width=\"2\"/><text x=\"228.5\" y=\"44\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"900\" fill=\"#64748B\">6</text><rect x=\"248\" y=\"18\" width=\"39\" height=\"40\" rx=\"6\" fill=\"#74C0FC\" stroke=\"#232538\" stroke-width=\"2.8\"/><text x=\"267.5\" y=\"44\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"900\" fill=\"#0B3C5D\">7</text><circle cx=\"267.5\" cy=\"11\" r=\"4.2\" fill=\"#FF6B6B\" stroke=\"#232538\" stroke-width=\"1.5\"/><rect x=\"287\" y=\"18\" width=\"39\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#232538\" stroke-width=\"2\"/><text x=\"306.5\" y=\"44\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"900\" fill=\"#64748B\">8</text><rect x=\"326\" y=\"18\" width=\"39\" height=\"40\" rx=\"6\" fill=\"#74C0FC\" stroke=\"#232538\" stroke-width=\"2.8\"/><text x=\"345.5\" y=\"44\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"900\" fill=\"#0B3C5D\">9</text><circle cx=\"345.5\" cy=\"11\" r=\"4.2\" fill=\"#FF6B6B\" stroke=\"#232538\" stroke-width=\"1.5\"/></svg>"
@@ -3148,7 +3148,7 @@ window.QUIZ_BANK = {
         "7"
       ],
       "answer": "5",
-      "hint": "초록 구슬 3개와 2개를 한데 모으면 5개가 돼요!",
+      "hint": "초록 구슬을 한 줄로 모아 처음부터 끝까지 하나씩 세어 보세요.",
       "ttsKo": "모으기 놀이! 3과 2를 모으면 얼마가 될까요?\n🟢🟢🟢 더하기 🟢🟢",
       "ttsEn": ""
     },
@@ -3168,7 +3168,7 @@ window.QUIZ_BANK = {
         "5"
       ],
       "answer": "3",
-      "hint": "4에 3을 더하면 7이 되니까 4와 3으로 가를 수 있어요!",
+      "hint": "4에서 시작해 7이 될 때까지 손가락을 몇 개 더 펴야 하는지 세어 보세요.",
       "ttsKo": "가르기 놀이! 7을 4와 몇으로 가를 수 있을까요?\n7 ➡️ ( 4 ) 와 빈칸",
       "ttsEn": ""
     },
@@ -3188,7 +3188,7 @@ window.QUIZ_BANK = {
         "10"
       ],
       "answer": "9",
-      "hint": "한 손 5개에 4개를 더 펴면 9개가 돼요!",
+      "hint": "한 손 손가락 5개를 모두 펴고, 다른 손으로 4개를 더 펴서 세어 보세요.",
       "ttsKo": "모으기 놀이! 5와 4를 모으면 얼마가 될까요?",
       "ttsEn": ""
     },
@@ -3208,7 +3208,7 @@ window.QUIZ_BANK = {
         "9"
       ],
       "answer": "7",
-      "hint": "하나, 둘, 셋, 넷, 다섯, 여섯, 일곱은 숫자 7이에요!",
+      "hint": "'하나, 둘, 셋…'을 차례로 세면서 손가락을 펴 보세요. '일곱'에서 멈춘 손가락이 몇 개인지 세어요.",
       "ttsKo": "'일곱'을 숫자로 바르게 쓴 것은 무엇일까요?",
       "ttsEn": ""
     },
@@ -3228,7 +3228,7 @@ window.QUIZ_BANK = {
         "둘째"
       ],
       "answer": "넷째",
-      "hint": "앞에 3명이 있으니까 그 바로 뒤인 피카츄는 넷째예요!",
+      "hint": "앞에 선 3명을 '첫째, 둘째, 셋째'로 세고, 피카츄는 그다음 차례예요.",
       "ttsKo": "달리기 줄에서 피카츄 앞에 3명이 서 있어요. 피카츄는 앞에서 몇째일까요?",
       "ttsEn": ""
     },
@@ -3248,7 +3248,7 @@ window.QUIZ_BANK = {
         "네모 판 모양"
       ],
       "answer": "공 모양",
-      "hint": "모서리가 없이 둥근 '공 모양'은 어느 쪽으로나 잘 굴러가요!",
+      "hint": "모서리나 평평한 면이 없어 어느 쪽으로 밀어도 굴러가는 모양을 떠올려 보세요.",
       "ttsKo": "축구공과 구슬처럼 사방으로 데구르르 잘 굴러가는 모양은?",
       "ttsEn": ""
     },
@@ -3268,7 +3268,7 @@ window.QUIZ_BANK = {
         "구름 모양"
       ],
       "answer": "상자 모양",
-      "hint": "평평한 면이 있는 '상자 모양'은 흔들리지 않고 높이 쌓을 수 있어요!",
+      "hint": "평평한 면이 있어 흔들리지 않고, 뾰족한 꼭짓점이 있는 모양을 떠올려 보세요.",
       "ttsKo": "주사위와 휴지 상자처럼 반듯한 면과 뾰족한 모서리가 있어 쌓기 좋은 모양은?",
       "ttsEn": ""
     },
@@ -3288,7 +3288,7 @@ window.QUIZ_BANK = {
         "별 모양"
       ],
       "answer": "둥근기둥 모양",
-      "hint": "세우면 쌓을 수 있고 눕히면 굴러가는 모양을 '둥근기둥 모양'이라고 해요!",
+      "hint": "세우면 평평한 면이 위아래에 있고, 눕히면 옆면이 둥글어서 굴러가요. 그런 모양의 이름을 떠올려 보세요.",
       "ttsKo": "딱풀이나 통조림 캔처럼 위아래는 둥글고 옆으로 눕히면 굴러가는 모양은?",
       "ttsEn": ""
     },
@@ -3308,7 +3308,7 @@ window.QUIZ_BANK = {
         "벽돌 모양"
       ],
       "answer": "공 모양",
-      "hint": "공 모양은 평평한 부분이 없어서 위에 다른 블록을 올리면 굴러가요!",
+      "hint": "평평한 부분이 하나도 없어서 위에 무엇을 올리면 굴러가 버리는 모양을 찾아요.",
       "ttsKo": "높이 쌓기 놀이를 할 때 맨 아래에 놓으면 굴러가 버려서 쌓기 어려운 모양은?",
       "ttsEn": ""
     },
@@ -3328,7 +3328,7 @@ window.QUIZ_BANK = {
         "2개"
       ],
       "answer": "4개",
-      "hint": "상자 모양 3개와 공 모양 1개를 더하면 모두 4개예요!",
+      "hint": "상자 모양 블록을 먼저 세고, 이어서 공 모양 블록을 더 세어 보세요.",
       "ttsKo": "로봇 장난감을 상자 모양 3개와 공 모양 1개로 만들었어요. 사용한 블록은 모두 몇 개일까요?",
       "ttsEn": ""
     },
@@ -3348,7 +3348,7 @@ window.QUIZ_BANK = {
         "5"
       ],
       "answer": "7",
-      "hint": "5에서 앞으로 2칸 더 세어 보면 6, 7이에요!",
+      "hint": "큰 수 5를 머릿속에 두고, 손가락 2개를 펴면서 이어 세어 보세요.",
       "ttsKo": "2 더하기 5 는 ?",
       "ttsEn": ""
     },
@@ -3368,7 +3368,7 @@ window.QUIZ_BANK = {
         "3"
       ],
       "answer": "5",
-      "hint": "8개 중에서 3개를 덜어 내면 5개가 남아요!",
+      "hint": "손가락 8개를 펴고 3개를 접은 뒤, 펴져 있는 손가락을 세어 보세요.",
       "ttsKo": "8 빼기 3 는 ?",
       "ttsEn": ""
     },
@@ -3388,7 +3388,7 @@ window.QUIZ_BANK = {
         "5"
       ],
       "answer": "6",
-      "hint": "아무것도 더하지 않는 0을 더하면 원래 수 6 그대로예요!",
+      "hint": "0은 아무것도 없다는 뜻이에요. 아무것도 더하지 않으면 수가 어떻게 되는지 생각해 보세요.",
       "ttsKo": "6 더하기 0 는 ?",
       "ttsEn": ""
     },
@@ -3408,7 +3408,7 @@ window.QUIZ_BANK = {
         "8"
       ],
       "answer": "0",
-      "hint": "9개에서 9개를 모두 빼면 하나도 남지 않아 0이 돼요!",
+      "hint": "가진 것을 모두 빼면 몇 개가 남는지 생각해 보세요.",
       "ttsKo": "9 빼기 9 는 ?",
       "ttsEn": ""
     },
@@ -3428,7 +3428,7 @@ window.QUIZ_BANK = {
         "4"
       ],
       "answer": "6",
-      "hint": "10이 되는 짝꿍 수! 4와 6이 만나면 딱 10이 돼요!",
+      "hint": "4에서 10까지 손가락을 펴면서 몇 개를 더 세야 하는지 알아보세요.",
       "ttsKo": "빈칸에 알맞은 수를 골라 보세요!\n4 더하기 빈칸 는 10",
       "ttsEn": ""
     },
@@ -3448,7 +3448,7 @@ window.QUIZ_BANK = {
         "9마리"
       ],
       "answer": "8마리",
-      "hint": "더 왔으니까 덧셈! 5 + 3 = 8마리예요!",
+      "hint": "'더 헤엄쳐 왔어요'는 수가 늘어난다는 뜻이에요. 처음 오리에 더 온 오리를 이어 세어 보세요.",
       "ttsKo": "연못에 오리 5마리가 있었는데 3마리가 더 헤엄쳐 왔어요. 오리는 모두 몇 마리일까요?",
       "ttsEn": ""
     },
@@ -3528,7 +3528,7 @@ window.QUIZ_BANK = {
         "다람쥐"
       ],
       "answer": "기린",
-      "hint": "기린 > 사슴 > 토끼 순서이므로 기린이 가장 키가 커요!",
+      "hint": "키를 비교한 두 문장을 이어서 키 순서대로 줄을 세워 보세요.",
       "ttsKo": "기린은 사슴보다 키가 크고, 사슴은 토끼보다 키가 커요. 키가 가장 큰 동물은?",
       "ttsEn": ""
     },
@@ -3548,7 +3548,7 @@ window.QUIZ_BANK = {
         "비교할 수 없다"
       ],
       "answer": "거실 바닥",
-      "hint": "넓이를 비교하면 거실 바닥이 손수건보다 훨씬 더 넓어요!",
+      "hint": "두 물건을 겹쳐 놓았다고 생각해 보세요. 남는 부분이 있는 쪽이 더 넓어요.",
       "ttsKo": "거실 바닥과 손수건의 넓이를 비교하면 어느 것이 더 넓을까요?",
       "ttsEn": ""
     },
@@ -3568,7 +3568,7 @@ window.QUIZ_BANK = {
         "20"
       ],
       "answer": "24",
-      "hint": "10개씩 묶음 2개는 20이고 낱개 4개를 합치면 24예요!",
+      "hint": "10개씩 묶음 2개가 얼마인지 먼저 생각하고, 낱개를 더해 보세요.",
       "ttsKo": "10개씩 묶음 2개와 낱개 4개는 얼마일까요?",
       "ttsEn": ""
     },
@@ -3588,7 +3588,7 @@ window.QUIZ_BANK = {
         "33"
       ],
       "answer": "30",
-      "hint": "10이 3개 모이면 30(삼십 또는 서른)이에요!",
+      "hint": "10, 20…처럼 10개씩 묶음을 하나씩 늘려 가며 세어 보세요. 낱개는 하나도 없어요.",
       "ttsKo": "10개씩 묶음 3개와 낱개 0개는 얼마일까요?",
       "ttsEn": ""
     },
@@ -3608,7 +3608,7 @@ window.QUIZ_BANK = {
         "11"
       ],
       "answer": "47",
-      "hint": "십의 자리에 4, 일의 자리에 7을 써서 47이 돼요!",
+      "hint": "10개씩 묶음의 수는 십의 자리에, 낱개의 수는 일의 자리에 써요.",
       "ttsKo": "10개씩 묶음 4개와 낱개 7개를 바르게 나타낸 수는?",
       "ttsEn": ""
     },
@@ -3628,7 +3628,7 @@ window.QUIZ_BANK = {
         "50"
       ],
       "answer": "30",
-      "hint": "열(10), 스물(20), 서른(30), 마흔(40), 쉰(50) 중 서른은 30이에요!",
+      "hint": "열, 스물, 서른, 마흔…은 10씩 커지는 수를 부르는 말이에요. 세 번째가 무엇인지 생각해 보세요.",
       "ttsKo": "'서른(삼십)'을 숫자로 바르게 쓴 것은 무엇일까요?",
       "ttsEn": ""
     },
@@ -3648,7 +3648,7 @@ window.QUIZ_BANK = {
         "15"
       ],
       "answer": "18",
-      "hint": "16에서 2만큼 더 뛰어 세면 18이에요!",
+      "hint": "수 띠의 수가 2씩 커지고 있어요. 빈칸 바로 앞의 수에서 2만큼 더 뛰어 세어 보세요.",
       "ttsKo": "수 띠에서 2씩 뛰어 세기를 할 때 빈칸(?)에 알맞은 수는?",
       "ttsEn": "",
       "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 76\" role=\"img\" aria-label=\"뛰어 세기 수 띠\"><rect x=\"4\" y=\"4\" width=\"372\" height=\"68\" rx=\"14\" fill=\"#FFFDF5\" stroke=\"#E2E8F0\" stroke-width=\"1.5\"/><rect x=\"23.0\" y=\"28\" width=\"54\" height=\"38\" rx=\"9\" fill=\"#E7F5FF\" stroke=\"#232538\" stroke-width=\"2.5\"/><text x=\"50.0\" y=\"53\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"900\" fill=\"#1E293B\">12</text><path d=\"M61.9,25 Q85.0,8 108.1,25\" fill=\"none\" stroke=\"#FA5252\" stroke-width=\"2.2\"/><text x=\"85.0\" y=\"17\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"900\" fill=\"#C92A2A\">+2</text><rect x=\"93.0\" y=\"28\" width=\"54\" height=\"38\" rx=\"9\" fill=\"#E7F5FF\" stroke=\"#232538\" stroke-width=\"2.5\"/><text x=\"120.0\" y=\"53\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"900\" fill=\"#1E293B\">14</text><path d=\"M131.9,25 Q155.0,8 178.1,25\" fill=\"none\" stroke=\"#FA5252\" stroke-width=\"2.2\"/><text x=\"155.0\" y=\"17\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"900\" fill=\"#C92A2A\">+2</text><rect x=\"163.0\" y=\"28\" width=\"54\" height=\"38\" rx=\"9\" fill=\"#E7F5FF\" stroke=\"#232538\" stroke-width=\"2.5\"/><text x=\"190.0\" y=\"53\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"900\" fill=\"#1E293B\">16</text><path d=\"M201.9,25 Q225.0,8 248.1,25\" fill=\"none\" stroke=\"#FA5252\" stroke-width=\"2.2\"/><text x=\"225.0\" y=\"17\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"900\" fill=\"#C92A2A\">+2</text><rect x=\"233.0\" y=\"28\" width=\"54\" height=\"38\" rx=\"9\" fill=\"#FFD43B\" stroke=\"#232538\" stroke-width=\"2.5\"/><text x=\"260.0\" y=\"53\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"900\" fill=\"#D9480F\">?</text><path d=\"M271.9,25 Q295.0,8 318.1,25\" fill=\"none\" stroke=\"#FA5252\" stroke-width=\"2.2\"/><text x=\"295.0\" y=\"17\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"900\" fill=\"#C92A2A\">+2</text><rect x=\"303.0\" y=\"28\" width=\"54\" height=\"38\" rx=\"9\" fill=\"#E7F5FF\" stroke=\"#232538\" stroke-width=\"2.5\"/><text x=\"330.0\" y=\"53\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"900\" fill=\"#1E293B\">20</text></svg>"
@@ -3669,7 +3669,7 @@ window.QUIZ_BANK = {
         "25"
       ],
       "answer": "40",
-      "hint": "10씩 커지므로 30 다음은 40이에요!",
+      "hint": "수 띠의 수가 10씩 커지고 있어요. 빈칸 바로 앞의 수에서 10만큼 더 뛰어 세어 보세요.",
       "ttsKo": "수 띠에서 10씩 뛰어 세기를 할 때 빈칸(?)에 알맞은 수는?",
       "ttsEn": "",
       "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 76\" role=\"img\" aria-label=\"뛰어 세기 수 띠\"><rect x=\"4\" y=\"4\" width=\"372\" height=\"68\" rx=\"14\" fill=\"#FFFDF5\" stroke=\"#E2E8F0\" stroke-width=\"1.5\"/><rect x=\"23.0\" y=\"28\" width=\"54\" height=\"38\" rx=\"9\" fill=\"#E7F5FF\" stroke=\"#232538\" stroke-width=\"2.5\"/><text x=\"50.0\" y=\"53\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"900\" fill=\"#1E293B\">10</text><path d=\"M61.9,25 Q85.0,8 108.1,25\" fill=\"none\" stroke=\"#FA5252\" stroke-width=\"2.2\"/><text x=\"85.0\" y=\"17\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"900\" fill=\"#C92A2A\">+10</text><rect x=\"93.0\" y=\"28\" width=\"54\" height=\"38\" rx=\"9\" fill=\"#E7F5FF\" stroke=\"#232538\" stroke-width=\"2.5\"/><text x=\"120.0\" y=\"53\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"900\" fill=\"#1E293B\">20</text><path d=\"M131.9,25 Q155.0,8 178.1,25\" fill=\"none\" stroke=\"#FA5252\" stroke-width=\"2.2\"/><text x=\"155.0\" y=\"17\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"900\" fill=\"#C92A2A\">+10</text><rect x=\"163.0\" y=\"28\" width=\"54\" height=\"38\" rx=\"9\" fill=\"#E7F5FF\" stroke=\"#232538\" stroke-width=\"2.5\"/><text x=\"190.0\" y=\"53\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"900\" fill=\"#1E293B\">30</text><path d=\"M201.9,25 Q225.0,8 248.1,25\" fill=\"none\" stroke=\"#FA5252\" stroke-width=\"2.2\"/><text x=\"225.0\" y=\"17\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"900\" fill=\"#C92A2A\">+10</text><rect x=\"233.0\" y=\"28\" width=\"54\" height=\"38\" rx=\"9\" fill=\"#FFD43B\" stroke=\"#232538\" stroke-width=\"2.5\"/><text x=\"260.0\" y=\"53\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"900\" fill=\"#D9480F\">?</text><path d=\"M271.9,25 Q295.0,8 318.1,25\" fill=\"none\" stroke=\"#FA5252\" stroke-width=\"2.2\"/><text x=\"295.0\" y=\"17\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"900\" fill=\"#C92A2A\">+10</text><rect x=\"303.0\" y=\"28\" width=\"54\" height=\"38\" rx=\"9\" fill=\"#E7F5FF\" stroke=\"#232538\" stroke-width=\"2.5\"/><text x=\"330.0\" y=\"53\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"900\" fill=\"#1E293B\">50</text></svg>"
@@ -3690,7 +3690,7 @@ window.QUIZ_BANK = {
         "29"
       ],
       "answer": "48",
-      "hint": "먼저 10개씩 묶음 수가 4개인 48과 42를 비교하면 낱개가 8개인 48이 제일 커요!",
+      "hint": "먼저 10개씩 묶음의 수(십의 자리)를 비교하고, 같으면 낱개의 수(일의 자리)를 비교해요.",
       "ttsKo": "수 띠 카드(39, 48, 29, 42) 중에서 가장 큰 수는 무엇일까요?",
       "ttsEn": "",
       "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 72\" role=\"img\" aria-label=\"두 자리 수 비교 수 띠\"><rect x=\"6\" y=\"6\" width=\"368\" height=\"60\" rx=\"14\" fill=\"#F1F5F9\" stroke=\"#94A3B8\" stroke-width=\"1.5\"/><rect x=\"21.0\" y=\"13\" width=\"74\" height=\"46\" rx=\"10\" fill=\"#FFD8A8\" stroke=\"#232538\" stroke-width=\"2.5\"/><text x=\"58.0\" y=\"38\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"900\" fill=\"#1E293B\">39</text><text x=\"58.0\" y=\"53\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"900\" fill=\"#475569\">10묶음 ●●●</text><rect x=\"109.0\" y=\"13\" width=\"74\" height=\"46\" rx=\"10\" fill=\"#A5D8FF\" stroke=\"#232538\" stroke-width=\"2.5\"/><text x=\"146.0\" y=\"38\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"900\" fill=\"#1E293B\">48</text><text x=\"146.0\" y=\"53\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"900\" fill=\"#475569\">10묶음 ●●●●</text><rect x=\"197.0\" y=\"13\" width=\"74\" height=\"46\" rx=\"10\" fill=\"#D3F9D8\" stroke=\"#232538\" stroke-width=\"2.5\"/><text x=\"234.0\" y=\"38\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"900\" fill=\"#1E293B\">29</text><text x=\"234.0\" y=\"53\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"900\" fill=\"#475569\">10묶음 ●●</text><rect x=\"285.0\" y=\"13\" width=\"74\" height=\"46\" rx=\"10\" fill=\"#FCC2D7\" stroke=\"#232538\" stroke-width=\"2.5\"/><text x=\"322.0\" y=\"38\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"900\" fill=\"#1E293B\">42</text><text x=\"322.0\" y=\"53\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"900\" fill=\"#475569\">10묶음 ●●●●</text></svg>"
@@ -3711,7 +3711,7 @@ window.QUIZ_BANK = {
         "50"
       ],
       "answer": "47",
-      "hint": "10개씩 묶음(30+10=40)과 낱개(2+5=7)를 각각 더하면 47이에요!",
+      "hint": "10개씩 묶음은 묶음끼리, 낱개는 낱개끼리 따로 더한 다음 합쳐 보세요.",
       "ttsKo": "32 더하기 15 는 ?",
       "ttsEn": ""
     },
@@ -3731,7 +3731,7 @@ window.QUIZ_BANK = {
         "40개"
       ],
       "answer": "45개",
-      "hint": "10개씩 4장(40개)과 낱개 5개를 합치면 45개예요!",
+      "hint": "10개씩 붙은 장의 수는 십의 자리, 낱개는 일의 자리에 놓고 수를 만들어 보세요.",
       "ttsKo": "스티커가 한 장에 10개씩 붙어 있어요. 4장과 낱개 5장이 있으면 스티커는 모두 몇 개일까요?",
       "ttsEn": ""
     }
@@ -5553,7 +5553,7 @@ window.QUIZ_BANK = {
         "마"
       ],
       "answer": "가",
-      "hint": "'ㄱ' 소리에 'ㅏ' 소리를 붙이면 '가'가 돼요!",
+      "hint": "'ㄱ' 소리를 내면서 바로 'ㅏ' 소리를 이어 붙여 보세요.",
       "ttsKo": "자음 'ㄱ'과 모음 'ㅏ'를 합치면 어떤 글자가 될까요?",
       "ttsEn": ""
     },
@@ -5573,7 +5573,7 @@ window.QUIZ_BANK = {
         "네"
       ],
       "answer": "노",
-      "hint": "'ㄴ' 아래에 위로 솟은 'ㅗ'를 받치면 '노'가 돼요!",
+      "hint": "'ㄴ' 아래에 'ㅗ'를 받쳐 쓰고, 두 소리를 이어서 읽어 보세요.",
       "ttsKo": "자음 'ㄴ'과 모음 'ㅗ'를 합치면 어떤 글자가 될까요?",
       "ttsEn": ""
     },
@@ -5593,7 +5593,7 @@ window.QUIZ_BANK = {
         "미"
       ],
       "answer": "무",
-      "hint": "무우 할 때의 '무' 글자가 만들어져요!",
+      "hint": "'ㅁ' 아래에 'ㅜ'를 받쳐 쓰고, 두 소리를 이어서 읽어 보세요.",
       "ttsKo": "자음 'ㅁ'과 모음 'ㅜ'를 합치면 어떤 글자가 될까요?",
       "ttsEn": ""
     },
@@ -5613,7 +5613,7 @@ window.QUIZ_BANK = {
         "ㅅ"
       ],
       "answer": "ㅂ",
-      "hint": "'바'는 자음 'ㅂ'과 모음 'ㅏ'가 만난 글자예요!",
+      "hint": "'바나나'의 첫 글자를 자음과 모음으로 나누어 보세요. 모음 'ㅏ' 앞에 있는 것이 자음이에요.",
       "ttsKo": "'바나나'의 첫 번째 글자에 들어 있는 자음은 무엇일까요?",
       "ttsEn": ""
     },
@@ -5633,7 +5633,7 @@ window.QUIZ_BANK = {
         "모두 있음"
       ],
       "answer": "ㅏ",
-      "hint": "'우'에는 ㅜ, '유'에는 ㅠ가 들어 있고 ㅏ는 없어요!",
+      "hint": "'우'와 '유'를 각각 자음과 모음으로 나누어 보고, 보기 가운데 나오지 않는 모음을 찾아요.",
       "ttsKo": "'우유'에 들어 있지 않은 모음은 무엇일까요?",
       "ttsEn": ""
     },
@@ -5653,7 +5653,7 @@ window.QUIZ_BANK = {
         "기린"
       ],
       "answer": "오리",
-      "hint": "'오리'의 '오'와 '리' 중 첫 글자 '오'가 'ㅇ'으로 시작해요!",
+      "hint": "보기 낱말의 첫 글자를 하나씩 보고, 동그라미 모양 자음이 앞에 있는 글자를 찾아요.",
       "ttsKo": "다음 중 동그라미 모양의 자음 'ㅇ'으로 시작하는 낱말은?",
       "ttsEn": ""
     },
@@ -5713,7 +5713,7 @@ window.QUIZ_BANK = {
         "아산"
       ],
       "answer": "우산",
-      "hint": "비를 막아 주는 '우산'이에요!",
+      "hint": "비를 막으려고 펼쳐 드는 물건의 이름을 소리 내어 말해 보고, 글자를 하나씩 비교해 보세요.",
       "ttsKo": "비 오는 날 머리에 펼쳐 쓰는 물건의 바른 이름은?",
       "ttsEn": ""
     },
@@ -5733,7 +5733,7 @@ window.QUIZ_BANK = {
         "아이"
       ],
       "answer": "우유",
-      "hint": "'우'와 '유'가 만난 '우유'예요!",
+      "hint": "하얀 마실 거리의 이름을 소리 내어 말해 보고, 첫 글자와 끝 글자의 모음을 확인해 보세요.",
       "ttsKo": "젖소가 우리에게 주는 하얗고 고소한 마실 거리는?",
       "ttsEn": ""
     },
@@ -5753,7 +5753,7 @@ window.QUIZ_BANK = {
         "ㄹ"
       ],
       "answer": "ㄴ",
-      "hint": "'사' 아래에 'ㄴ' 받침이 들어가서 '산'이 되었어요!",
+      "hint": "'산'을 천천히 읽으면서 마지막에 혀끝이 어디에 닿는지 느껴 보세요.",
       "ttsKo": "'산' 글자 아래에 들어 있는 받침은 무엇일까요?",
       "ttsEn": ""
     },
@@ -5773,7 +5773,7 @@ window.QUIZ_BANK = {
         "ㅂ"
       ],
       "answer": "ㅇ",
-      "hint": "'고' 아래에 동그란 'ㅇ' 받침이 들어가서 '공'이 돼요!",
+      "hint": "'공'을 천천히 읽으면서 마지막에 콧소리가 나는 받침을 떠올려 보세요.",
       "ttsKo": "'공' 글자 아래에 들어 있는 받침은 무엇일까요?",
       "ttsEn": ""
     },
@@ -5793,7 +5793,7 @@ window.QUIZ_BANK = {
         "책"
       ],
       "answer": "물",
-      "hint": "'달'과 '물'은 모두 아래에 'ㄹ' 받침이 있어요!",
+      "hint": "보기 낱말을 하나씩 읽으면서 '달'처럼 끝에서 혀가 굴러가는 받침이 있는지 들어 보세요.",
       "ttsKo": "'달' 글자와 같은 'ㄹ' 받침이 들어 있는 낱말은?",
       "ttsEn": ""
     },
@@ -5813,7 +5813,7 @@ window.QUIZ_BANK = {
         "갈"
       ],
       "answer": "갑",
-      "hint": "'가' + 받침 'ㅂ'은 '갑'이에요!",
+      "hint": "'가'를 읽고 입술을 꼭 다물며 끝내 보세요. 그 소리가 나는 글자를 찾아요.",
       "ttsKo": "'가' 아래에 'ㅂ' 받침을 넣으면 어떤 글자가 될까요?",
       "ttsEn": ""
     },
@@ -5833,7 +5833,7 @@ window.QUIZ_BANK = {
         "둘 다 있음"
       ],
       "answer": "박",
-      "hint": "'수'는 받침이 없고 '박'에는 'ㄱ' 받침이 있어요!",
+      "hint": "두 글자를 하나씩 보면서 모음 아래에 자음이 붙어 있는지 살펴보세요.",
       "ttsKo": "'수박'에서 받침이 있는 글자는 어느 것일까요?",
       "ttsEn": ""
     },
@@ -5873,7 +5873,7 @@ window.QUIZ_BANK = {
         "미안합니다."
       ],
       "answer": "안녕하세요?",
-      "hint": "선생님과 친구를 만났을 때는 밝게 '안녕하세요?'라고 인사해요!",
+      "hint": "아침에 웃어른을 처음 만났을 때 하는 인사말을 떠올려 보세요.",
       "ttsKo": "아침에 학교에서 선생님을 만났을 때 알맞은 인사말은?",
       "ttsEn": ""
     },
@@ -5893,7 +5893,7 @@ window.QUIZ_BANK = {
         "잘 자!"
       ],
       "answer": "고마워!",
-      "hint": "도움을 받았을 때는 고마운 마음을 담아 '고마워!'라고 말해요.",
+      "hint": "친구가 나를 도와주었을 때 어떤 마음이 드는지 생각하고, 그 마음을 전하는 말을 찾아요.",
       "ttsKo": "친구가 지우개를 빌려주었을 때 해야 할 알맞은 말은?",
       "ttsEn": ""
     },
@@ -5933,7 +5933,7 @@ window.QUIZ_BANK = {
         "[꽃이]"
       ],
       "answer": "[꼬치]",
-      "hint": "받침 'ㅊ' 소리가 뒤의 '이'로 이어져 [꼬치]라고 소리 나요!",
+      "hint": "받침 'ㅊ' 뒤에 '이'가 오면 받침이 뒷글자 첫소리로 넘어가 소리 나요.",
       "ttsKo": "'꽃이 피었어요'에서 '꽃이'는 소리 내어 읽을 때 어떻게 들릴까요?",
       "ttsEn": ""
     },
@@ -5953,7 +5953,7 @@ window.QUIZ_BANK = {
         "[갈치]"
       ],
       "answer": "[가치]",
-      "hint": "'같이'는 소리 내어 읽을 때 [가치]라고 발음해요!",
+      "hint": "받침 'ㅌ' 뒤에 '이'가 오면 소리가 바뀌어요. '굳이', '해돋이'를 소리 내어 읽어 보세요.",
       "ttsKo": "'친구와 같이 가요'에서 '같이'를 바르게 소리 내어 읽은 것은?",
       "ttsEn": ""
     },
@@ -5973,7 +5973,7 @@ window.QUIZ_BANK = {
         "구어"
       ],
       "answer": "국어",
-      "hint": "소리는 [구거]로 나지만 쓸 때는 '국어'라고 적어요!",
+      "hint": "소리 나는 대로 쓰지 않는 낱말이 있어요. 받침이 뒷글자로 넘어가 소리 나는 것을 생각하며 바른 표기를 찾아요.",
       "ttsKo": "소리 내어 읽을 때 [구거]라고 들리는 과목 이름의 바른 표기는?",
       "ttsEn": ""
     },
@@ -6073,7 +6073,7 @@ window.QUIZ_BANK = {
         "춥니다"
       ],
       "answer": "톡톡톡",
-      "hint": "우산 위에 떨어지는 소리를 '톡톡톡'이라고 표현했어요!",
+      "hint": "소리를 흉내 낸 말은 무언가가 내는 소리를 글자로 옮긴 말이에요. 빗방울이 우산에 떨어질 때 나는 소리를 찾아요.",
       "ttsKo": "창작 동시: '빗방울이 우산 위에서 톡톡톡 춤을 춥니다.' 빗방울 소리를 흉내 낸 말은?",
       "ttsEn": ""
     },
@@ -6093,7 +6093,7 @@ window.QUIZ_BANK = {
         "눈사람"
       ],
       "answer": "도토리",
-      "hint": "다람쥐가 겨울을 준비하며 모으는 먹이는 '도토리'예요!",
+      "hint": "짧은 글을 다시 읽고 '모아요' 바로 앞에 있는 말을 찾아보세요.",
       "ttsKo": "짧은 글: '다람쥐는 겨울이 오기 전에 도토리를 모아요.' 다람쥐가 모으는 것은?",
       "ttsEn": ""
     },
@@ -6133,7 +6133,7 @@ window.QUIZ_BANK = {
         "구름으로"
       ],
       "answer": "구름이",
-      "hint": "'무엇이 떠 있어요'에 맞게 '구름이'를 넣어야 자연스러워요!",
+      "hint": "'무엇이 떠 있어요'처럼 '떠 있다' 앞에는 '무엇이'가 와야 자연스러워요.",
       "ttsKo": "'하늘에 ( ) 떠 있어요.' 빈칸에 자연스럽게 들어갈 말은?",
       "ttsEn": ""
     },
@@ -6153,7 +6153,7 @@ window.QUIZ_BANK = {
         "입어요"
       ],
       "answer": "읽어요",
-      "hint": "책은 눈과 입으로 '읽어요'와 짝을 이루어요!",
+      "hint": "그림책을 가지고 하는 일을 떠올려 보세요. 마시거나 신거나 입는 물건이 아니에요.",
       "ttsKo": "'동생이 그림책을 ( ).' 문장 끝에 어울리는 말은 무엇일까요?",
       "ttsEn": ""
     },
@@ -6173,7 +6173,7 @@ window.QUIZ_BANK = {
         "나비"
       ],
       "answer": "거북이",
-      "hint": "거북이는 날개가 없고 땅과 물속을 천천히 걸어 다녀요!",
+      "hint": "보기의 동물을 하나씩 떠올리며 날개가 있는지 생각해 보세요.",
       "ttsKo": "다음 중 하늘을 날아다니는 동물이 아닌 것은?",
       "ttsEn": ""
     },
@@ -6193,7 +6193,7 @@ window.QUIZ_BANK = {
         "공책"
       ],
       "answer": "프라이팬",
-      "hint": "프라이팬은 부엌에서 요리할 때 쓰는 도구예요!",
+      "hint": "보기의 물건을 하나씩 떠올리며 어디에서 쓰는 물건인지 생각해 보세요.",
       "ttsKo": "학교 교실에서 공부할 때 쓰는 학용품이 아닌 것은?",
       "ttsEn": ""
     },
@@ -6213,7 +6213,7 @@ window.QUIZ_BANK = {
         "펄펄"
       ],
       "answer": "아장아장",
-      "hint": "작고 귀여운 아기나 병아리가 걷는 모습은 '아장아장'이에요!",
+      "hint": "작은 발로 조금씩 귀엽게 걷는 모습을 떠올려 보세요. 천둥이나 물결을 흉내 낸 말이 아니에요.",
       "ttsKo": "아기 병아리가 종종걸음으로 걷는 모양을 흉내 낸 말은?",
       "ttsEn": ""
     },
@@ -6253,7 +6253,7 @@ window.QUIZ_BANK = {
         "먹어"
       ],
       "answer": "주셨어요",
-      "hint": "할머니처럼 웃어른께는 '주셨어요'처럼 높임말을 써요!",
+      "hint": "할머니는 웃어른이에요. 웃어른의 행동에는 '-시-'가 들어간 높임 표현을 써요.",
       "ttsKo": "'할머니께서 과일을 ( ).' 웃어른께 알맞은 높임말은?",
       "ttsEn": ""
     }
@@ -8076,7 +8076,7 @@ window.QUIZ_BANK = {
         "d"
       ],
       "answer": "a",
-      "hint": "대문자 A의 짝꿍 소문자는 동그란 모양에 꼬리가 달린 'a'예요!",
+      "hint": "소문자는 대문자보다 작고 동글동글해요. 사과를 영어로 쓸 때 맨 앞에 오는 글자를 떠올려 보세요.",
       "ttsKo": "대문자 'A'의 짝꿍 소문자는 무엇일까요?",
       "ttsEn": "Apple"
     },
@@ -8097,7 +8097,7 @@ window.QUIZ_BANK = {
         "a"
       ],
       "answer": "b",
-      "hint": "기둥 오른쪽에 배가 볼록 나온 'b'가 B의 소문자예요!",
+      "hint": "모양이 비슷한 소문자가 여럿 있어요. 기둥이 위로 솟고 볼록한 배가 오른쪽 아래에 붙은 글자를 찾아요.",
       "ttsKo": "대문자 'B'의 짝꿍 소문자는 무엇일까요?",
       "ttsEn": "Bear"
     },
@@ -8118,7 +8118,7 @@ window.QUIZ_BANK = {
         "D"
       ],
       "answer": "A",
-      "hint": "'애플(apple)'은 [애] 소리가 나는 알파벳 A로 시작해요!",
+      "hint": "'애플'의 첫소리 [애]를 소리 내 보고, 그 소리가 나는 알파벳을 찾아요.",
       "ttsKo": "발음을 잘 듣고 정답을 골라 보세요.",
       "ttsEn": "apple"
     },
@@ -8139,7 +8139,7 @@ window.QUIZ_BANK = {
         "D"
       ],
       "answer": "C",
-      "hint": "'캣(cat)'은 [크] 소리가 나는 알파벳 C로 시작해요!",
+      "hint": "'캣'의 첫소리 [크]를 소리 내 보고, 그 소리가 나는 알파벳을 찾아요.",
       "ttsKo": "발음을 잘 듣고 정답을 골라 보세요.",
       "ttsEn": "cat"
     },
@@ -8160,7 +8160,7 @@ window.QUIZ_BANK = {
         "J"
       ],
       "answer": "G",
-      "hint": "E, F 다음에는 G가 오고 그다음이 H예요!",
+      "hint": "알파벳 노래를 A부터 불러 보면서 F와 H 사이에 오는 글자를 찾아요.",
       "ttsKo": "알파벳 순서대로 빈칸에 들어갈 글자는?\nE → F → ( ? ) → H",
       "ttsEn": "E, F, G, H"
     },
@@ -8181,7 +8181,7 @@ window.QUIZ_BANK = {
         "c"
       ],
       "answer": "e",
-      "hint": "대문자 E의 소문자는 'e'예요!",
+      "hint": "대문자의 오른쪽 가로선 세 개가 동그랗게 말린 모양을 떠올려 보세요.",
       "ttsKo": "대문자 'E'의 짝꿍 소문자는 무엇일까요?",
       "ttsEn": "egg"
     },
@@ -8202,7 +8202,7 @@ window.QUIZ_BANK = {
         "H"
       ],
       "answer": "F",
-      "hint": "'피시(fish)'는 윗니로 아랫입술을 살짝 스치는 F로 시작해요!",
+      "hint": "윗니로 아랫입술을 살짝 물고 바람을 내보내는 소리로 시작해요.",
       "ttsKo": "발음을 잘 듣고 정답을 골라 보세요.",
       "ttsEn": "fish"
     },
@@ -8223,7 +8223,7 @@ window.QUIZ_BANK = {
         "g"
       ],
       "answer": "h",
-      "hint": "[흐] 소리가 나는 알파벳 'h'로 시작해요!",
+      "hint": "'햇'의 첫소리 [흐]를 소리 내 보고, 그 소리가 나는 소문자를 찾아요.",
       "ttsKo": "🎩 모자 그림의 영어 단어 'hat'은 어떤 알파벳으로 시작할까요?",
       "ttsEn": "hat"
     },
@@ -8244,7 +8244,7 @@ window.QUIZ_BANK = {
         "k"
       ],
       "answer": "i",
-      "hint": "위에 작은 점이 콕 찍힌 'i'가 I의 소문자예요!",
+      "hint": "대문자 I는 막대 하나예요. 소문자는 짧은 막대 위에 점이 하나 찍혀 있어요.",
       "ttsKo": "대문자 'I'의 짝꿍 소문자는 무엇일까요?",
       "ttsEn": "igloo"
     },
@@ -8265,7 +8265,7 @@ window.QUIZ_BANK = {
         "N"
       ],
       "answer": "L",
-      "hint": "I, J, K 다음에는 L이 와요!",
+      "hint": "알파벳 노래를 I부터 불러 보면서 K 다음에 오는 글자를 찾아요.",
       "ttsKo": "알파벳 순서대로 빈칸에 들어갈 글자는?\nI → J → K → ( ? )",
       "ttsEn": "I, J, K, L"
     },
@@ -8286,7 +8286,7 @@ window.QUIZ_BANK = {
         "K"
       ],
       "answer": "L",
-      "hint": "'라이언(lion)'은 혀끝을 윗잇몸에 대는 [르] 소리 L로 시작해요!",
+      "hint": "혀끝을 윗잇몸에 댔다 떼며 [르] 소리를 내 보세요. 그 소리가 나는 알파벳을 찾아요.",
       "ttsKo": "발음을 잘 듣고 정답을 골라 보세요.",
       "ttsEn": "lion"
     },
@@ -8307,7 +8307,7 @@ window.QUIZ_BANK = {
         "u"
       ],
       "answer": "m",
-      "hint": "산봉우리가 두 개 있는 'm'이 M의 소문자예요!",
+      "hint": "대문자 M처럼 소문자도 봉우리가 있어요. n과 헷갈리지 않게 봉우리 개수를 세어 보세요.",
       "ttsKo": "대문자 'M'의 짝꿍 소문자는 무엇일까요?",
       "ttsEn": "milk"
     },
@@ -8328,7 +8328,7 @@ window.QUIZ_BANK = {
         "P"
       ],
       "answer": "M",
-      "hint": "입술을 다물었다 떼며 내는 [음] 소리 M으로 시작해요!",
+      "hint": "입술을 다물었다 떼며 [음] 소리를 내 보세요. 그 소리가 나는 알파벳을 찾아요.",
       "ttsKo": "발음을 잘 듣고 정답을 골라 보세요.",
       "ttsEn": "monkey"
     },
@@ -8349,7 +8349,7 @@ window.QUIZ_BANK = {
         "o"
       ],
       "answer": "p",
-      "hint": "[프] 소리가 나는 알파벳 'p'로 시작해요!",
+      "hint": "입술을 붙였다가 터뜨리며 [프] 소리를 내 보세요. 그 소리가 나는 소문자를 찾아요.",
       "ttsKo": "🐷 돼지 그림의 영어 단어 'pig'는 어떤 알파벳으로 시작할까요?",
       "ttsEn": "pig"
     },
@@ -8370,7 +8370,7 @@ window.QUIZ_BANK = {
         "d"
       ],
       "answer": "q",
-      "hint": "동그라미 오른쪽 기둥이 아래로 내려가는 'q'가 Q의 소문자예요!",
+      "hint": "동그라미 방향이 다른 소문자가 여럿 있어요. 동그라미가 왼쪽에 있고 기둥이 오른쪽 아래로 내려가는 글자를 찾아요.",
       "ttsKo": "대문자 'Q'의 짝꿍 소문자는 무엇일까요?",
       "ttsEn": "queen"
     },
@@ -8391,7 +8391,7 @@ window.QUIZ_BANK = {
         "W"
       ],
       "answer": "S",
-      "hint": "Q, R 다음에는 구불구불 뱀 모양의 S가 와요!",
+      "hint": "알파벳 노래를 Q부터 불러 보면서 R과 T 사이에 오는 글자를 찾아요.",
       "ttsKo": "알파벳 순서대로 빈칸에 들어갈 글자는?\nQ → R → ( ? ) → T → U",
       "ttsEn": "Q, R, S, T, U"
     },
@@ -8412,7 +8412,7 @@ window.QUIZ_BANK = {
         "U"
       ],
       "answer": "S",
-      "hint": "'선(sun)'은 [스] 소리가 나는 S로 시작해요!",
+      "hint": "'선'의 첫소리 [스]를 소리 내 보고, 그 소리가 나는 알파벳을 찾아요.",
       "ttsKo": "발음을 잘 듣고 정답을 골라 보세요.",
       "ttsEn": "sun"
     },
@@ -8433,7 +8433,7 @@ window.QUIZ_BANK = {
         "S"
       ],
       "answer": "Z",
-      "hint": "알파벳 노래의 맨 마지막 글자는 Z(지/제트)예요!",
+      "hint": "알파벳 노래를 끝까지 불러 보세요. 마지막에 부르는 글자를 찾아요.",
       "ttsKo": "알파벳 26글자의 맨 마지막 글자는 무엇일까요?\nV → W → X → Y → ( ? )",
       "ttsEn": "V, W, X, Y, Z"
     },
@@ -8454,7 +8454,7 @@ window.QUIZ_BANK = {
         "y"
       ],
       "answer": "z",
-      "hint": "윙윙거리는 [즈] 소리의 알파벳 'z'로 시작해요!",
+      "hint": "'지브라'의 첫소리 [즈]를 벌이 윙윙거리듯 소리 내 보세요. 그 소리가 나는 소문자를 찾아요.",
       "ttsKo": "🦓 얼룩말 그림의 영어 단어 'zebra'는 어떤 알파벳으로 시작할까요?",
       "ttsEn": "zebra"
     },
@@ -8475,7 +8475,7 @@ window.QUIZ_BANK = {
         "Sleep!"
       ],
       "answer": "Hello!",
-      "hint": "만났을 때는 손을 흔들며 'Hello!' 또는 'Hi!'라고 인사해요!",
+      "hint": "처음 만났을 때 손을 흔들며 하는 인사예요. 헤어질 때 하는 인사와 헷갈리지 않게 보세요.",
       "ttsKo": "친구를 처음 만났을 때 반갑게 인사하는 영어 표현은?",
       "ttsEn": "Hello!"
     },
@@ -8496,7 +8496,7 @@ window.QUIZ_BANK = {
         "Good morning!"
       ],
       "answer": "Goodbye!",
-      "hint": "헤어질 때는 'Goodbye!' 또는 'Bye!'라고 인사해요!",
+      "hint": "헤어질 때 손을 흔들며 하는 인사예요. 'Bye'가 들어 있는 말을 찾아요.",
       "ttsKo": "친구와 헤어질 때 '안녕히 가!'라고 인사하는 영어 표현은?",
       "ttsEn": "Goodbye!"
     },
@@ -8517,7 +8517,7 @@ window.QUIZ_BANK = {
         "Wake up!"
       ],
       "answer": "Thank you!",
-      "hint": "고마운 마음을 전할 때는 'Thank you!'라고 말해요!",
+      "hint": "고마운 마음을 전하는 말이에요. 'you'가 들어 있는 보기들을 잘 비교해 보세요.",
       "ttsKo": "선물을 받았을 때 '고마워요!'라고 말하는 영어 표현은?",
       "ttsEn": "Thank you!"
     },
@@ -8538,7 +8538,7 @@ window.QUIZ_BANK = {
         "I'm hungry."
       ],
       "answer": "Good morning!",
-      "hint": "아침(morning)에는 'Good morning!'이라고 인사해요!",
+      "hint": "아침은 영어로 'morning'이에요. 아침이 들어 있는 인사를 찾아요.",
       "ttsKo": "아침에 일어나 반갑게 건네는 영어 아침 인사는?",
       "ttsEn": "Good morning!"
     },
@@ -8580,7 +8580,7 @@ window.QUIZ_BANK = {
         "yellow"
       ],
       "answer": "red",
-      "hint": "사과와 소방차의 빨간색은 영어로 'red'예요!",
+      "hint": "사과와 소방차의 색이에요. 세 글자로 된 색깔 낱말을 찾아요.",
       "ttsKo": "🟥 빨간색을 영어로 무엇이라고 할까요?",
       "ttsEn": "red"
     },
@@ -8601,7 +8601,7 @@ window.QUIZ_BANK = {
         "pink"
       ],
       "answer": "blue",
-      "hint": "맑은 하늘과 바다의 파란색은 영어로 'blue'예요!",
+      "hint": "맑은 하늘과 바다의 색이에요. 'b'로 시작하는 색깔 낱말을 찾아요.",
       "ttsKo": "🟦 파란색을 영어로 무엇이라고 할까요?",
       "ttsEn": "blue"
     },
@@ -8622,7 +8622,7 @@ window.QUIZ_BANK = {
         "orange"
       ],
       "answer": "yellow",
-      "hint": "바나나와 병아리의 노란색은 영어로 'yellow'예요!",
+      "hint": "바나나와 병아리의 색이에요. 'y'로 시작하는 색깔 낱말을 찾아요.",
       "ttsKo": "🟨 노란색을 영어로 무엇이라고 할까요?",
       "ttsEn": "yellow"
     },
@@ -8643,7 +8643,7 @@ window.QUIZ_BANK = {
         "brown"
       ],
       "answer": "green",
-      "hint": "나뭇잎의 초록색은 영어로 'green'이에요!",
+      "hint": "나뭇잎의 색이에요. 'g'로 시작하는 색깔 낱말을 찾아요.",
       "ttsKo": "🟩 초록색을 영어로 무엇이라고 할까요?",
       "ttsEn": "green"
     },
@@ -8664,7 +8664,7 @@ window.QUIZ_BANK = {
         "four"
       ],
       "answer": "one",
-      "hint": "원, 투, 쓰리 할 때 1은 'one'이에요!",
+      "hint": "영어로 수를 셀 때 맨 처음 하는 말을 떠올려 보세요.",
       "ttsKo": "숫자 '1(하나)'을 영어로 무엇이라고 할까요?",
       "ttsEn": "one"
     },
@@ -8685,7 +8685,7 @@ window.QUIZ_BANK = {
         "five"
       ],
       "answer": "two",
-      "hint": "원(one) 다음 숫자 2는 'two'예요!",
+      "hint": "영어로 하나, 둘, 셋을 세어 보세요. 두 번째로 하는 말을 찾아요.",
       "ttsKo": "숫자 '2(둘)'를 영어로 무엇이라고 할까요?",
       "ttsEn": "two"
     },
@@ -8706,7 +8706,7 @@ window.QUIZ_BANK = {
         "six"
       ],
       "answer": "three",
-      "hint": "원, 투 다음 숫자 3은 'three'예요!",
+      "hint": "영어로 하나, 둘, 셋을 세어 보세요. 세 번째로 하는 말을 찾아요.",
       "ttsKo": "숫자 '3(셋)'을 영어로 무엇이라고 할까요?",
       "ttsEn": "three"
     },
@@ -8727,7 +8727,7 @@ window.QUIZ_BANK = {
         "seven"
       ],
       "answer": "five",
-      "hint": "하이파이브(High five) 할 때의 5가 바로 'five'예요!",
+      "hint": "손바닥을 마주치는 '하이○○○'를 떠올려 보세요. 손가락이 다섯 개 다 펴져 있어요.",
       "ttsKo": "손가락 다섯 개! 숫자 '5'를 영어로 무엇이라고 할까요?",
       "ttsEn": "five"
     },
@@ -8748,7 +8748,7 @@ window.QUIZ_BANK = {
         "nine"
       ],
       "answer": "seven",
-      "hint": "식스(six) 다음 숫자 7은 'seven'이에요!",
+      "hint": "영어로 six 다음에 오는 수를 떠올려 보세요.",
       "ttsKo": "무지개 일곱 빛깔! 숫자 '7'을 영어로 무엇이라고 할까요?",
       "ttsEn": "seven"
     },
@@ -8769,7 +8769,7 @@ window.QUIZ_BANK = {
         "two"
       ],
       "answer": "ten",
-      "hint": "에잇(8), 나인(9), 텐(10)! 10은 'ten'이에요!",
+      "hint": "영어로 eight, nine 다음에 오는 수를 떠올려 보세요.",
       "ttsKo": "양손 손가락을 모두 폈어요! 숫자 '10'을 영어로 무엇이라고 할까요?",
       "ttsEn": "ten"
     },
@@ -8811,7 +8811,7 @@ window.QUIZ_BANK = {
         "See you tomorrow!"
       ],
       "answer": "Good night!",
-      "hint": "밤(night)에 잘 자라고 인사할 때는 'Good night!'이라고 해요!",
+      "hint": "밤은 영어로 'night'이에요. 밤이 들어 있는 인사를 찾아요.",
       "ttsKo": "밤에 잠자리에 들기 전 부모님께 하는 영어 인사말은?",
       "ttsEn": "Good night!"
     }
@@ -9065,7 +9065,7 @@ window.QUIZ_BANK = {
         "달"
       ],
       "answer": "달",
-      "hint": "문장이 설명하는 모양과 특징을 떠올려 보세요! 정답은 '달'(으)로 시작해요.",
+      "hint": "밤하늘에 떠서 모양이 날마다 조금씩 바뀌는 것을 떠올려 보세요.",
       "ttsKo": "밤에만 하늘에 나와서 깜깜한 세상을 환하게 비춰 주는 둥근 것은?",
       "ttsEn": ""
     },
@@ -9380,7 +9380,7 @@ window.QUIZ_BANK = {
         "문"
       ],
       "answer": "문",
-      "hint": "문장이 설명하는 모양과 특징을 떠올려 보세요! 정답은 '문'(으)로 시작해요.",
+      "hint": "방에 들어가고 나갈 때 손잡이를 잡고 여는 것을 떠올려 보세요.",
       "ttsKo": "손잡이를 돌리거나 밀면 방 안과 밖을 오갈 수 있게 열리는 것은?",
       "ttsEn": ""
     },
@@ -9926,7 +9926,7 @@ window.QUIZ_BANK = {
         "가위"
       ],
       "answer": "못",
-      "hint": "문장이 설명하는 모양과 특징을 떠올려 보세요! 정답은 '못'(으)로 시작해요.",
+      "hint": "망치로 두드려서 나무에 박아 넣는 뾰족한 물건을 떠올려 보세요.",
       "ttsKo": "'망치'로 통통 칠 때 함께 쓰는 단짝 물건은?",
       "ttsEn": ""
     },
@@ -9989,7 +9989,7 @@ window.QUIZ_BANK = {
         "허리"
       ],
       "answer": "발",
-      "hint": "문장이 설명하는 모양과 특징을 떠올려 보세요! 정답은 '발'(으)로 시작해요.",
+      "hint": "장갑은 손에 끼고 양말은 몸의 어느 부분에 신는지 떠올려 보세요. 걸을 때 땅에 닿는 곳이에요.",
       "ttsKo": "'장갑'은 손에 끼고, '양말'은 어디에 신을까요?",
       "ttsEn": ""
     },
@@ -10199,7 +10199,7 @@ window.QUIZ_BANK = {
         "손바닥"
       ],
       "answer": "귀",
-      "hint": "문장이 설명하는 모양과 특징을 떠올려 보세요! 정답은 '귀'(으)로 시작해요.",
+      "hint": "책은 눈으로 보고, 소리는 몸의 어느 부분으로 듣는지 떠올려 보세요.",
       "ttsKo": "'책'은 눈으로 읽고, '음악'은 무엇으로 들을까요?",
       "ttsEn": ""
     },
@@ -10220,7 +10220,7 @@ window.QUIZ_BANK = {
         "손톱"
       ],
       "answer": "코",
-      "hint": "문장이 설명하는 모양과 특징을 떠올려 보세요! 정답은 '코'(으)로 시작해요.",
+      "hint": "냄새를 맡을 때 킁킁거리는 얼굴의 부분을 떠올려 보세요.",
       "ttsKo": "꽃향기가 향기로운지 맡아 보려면 우리 몸의 어디를 쓸까요?",
       "ttsEn": ""
     },
@@ -10724,7 +10724,7 @@ window.QUIZ_BANK = {
         "팽이버섯"
       ],
       "answer": "토끼",
-      "hint": "길쭉한 두 귀로 깡충깡충 뛰는 귀여운 동물은 토끼예요!",
+      "hint": "긴 귀, 당근, 깡충깡충 세 가지 단서를 모두 가진 동물을 찾아요.",
       "ttsKo": "나는 귀가 길고 당근을 좋아하며 깡충깡충 잘 뛰어요. 나는 누구일까요?",
       "ttsEn": ""
     },
@@ -10745,7 +10745,7 @@ window.QUIZ_BANK = {
         "책상"
       ],
       "answer": "별",
-      "hint": "밤하늘에서 반짝반짝 빛나는 것은 별이에요!",
+      "hint": "밤하늘에서 반짝반짝 빛나는 것을 떠올려 보세요. 낮에는 햇빛 때문에 보이지 않아요.",
       "ttsKo": "낮에는 숨어 있다가 밤이 되면 까만 하늘에서 반짝반짝 빛나는 것은?",
       "ttsEn": ""
     },
@@ -10766,7 +10766,7 @@ window.QUIZ_BANK = {
         "☁️"
       ],
       "answer": "🌙",
-      "hint": "별과 달이 한 번씩 번갈아 나오니까 별 다음은 달(🌙)이에요!",
+      "hint": "모양이 어떤 순서로 되풀이되는지 살펴보세요. 마지막 모양 다음에는 무엇이 올 차례일까요?",
       "ttsKo": "규칙을 보고 빈칸에 올 모양을 골라 보세요!\n⭐ 🌙 ⭐ 🌙 ⭐ 빈칸",
       "ttsEn": ""
     },
@@ -10787,7 +10787,7 @@ window.QUIZ_BANK = {
         "딸기"
       ],
       "answer": "자동차",
-      "hint": "사과·바나나·딸기는 먹는 과일이고, 자동차는 타는 탈것이에요!",
+      "hint": "보기 네 개를 먹는 것과 타는 것으로 나누어 보세요.",
       "ttsKo": "네 개 중에서 혼자 성질이 다른 하나를 찾아보세요!",
       "ttsEn": ""
     },
@@ -10808,7 +10808,7 @@ window.QUIZ_BANK = {
         "꽃게"
       ],
       "answer": "다람쥐",
-      "hint": "다람쥐는 숲속 나무 위를 오르내리며 살아요!",
+      "hint": "보기의 동물이 각각 어디에 사는지 떠올려 보세요. 바다나 물속이 아닌 곳에 사는 동물을 찾아요.",
       "ttsKo": "물속에 살지 않는 동물을 하나 골라 보세요!",
       "ttsEn": ""
     },
@@ -10829,7 +10829,7 @@ window.QUIZ_BANK = {
         "점프!"
       ],
       "answer": "쿵!",
-      "hint": "'짝-짝-쿵' 세 박자 마디가 반복되므로 마지막은 '쿵!'이에요!",
+      "hint": "세 박자가 한 묶음으로 되풀이돼요. 첫 번째 묶음의 세 번째 박자가 무엇이었는지 보세요.",
       "ttsKo": "박수 규칙 놀이! 빈칸에 알맞은 동작은 무엇일까요?\n짝! 짝! 쿵! · 짝! 짝! 빈칸",
       "ttsEn": ""
     },
@@ -10934,7 +10934,7 @@ window.QUIZ_BANK = {
         "소방차"
       ],
       "answer": "베개",
-      "hint": "베개는 잠잘 때 머리에 베는 푹신한 물건이라 바퀴가 없어요!",
+      "hint": "보기의 물건을 하나씩 떠올리며 바퀴가 달려 있는지 생각해 보세요.",
       "ttsKo": "바퀴가 달려 굴러가는 물건이 아닌 것은 무엇일까요?",
       "ttsEn": ""
     },
@@ -10976,7 +10976,7 @@ window.QUIZ_BANK = {
         "구두"
       ],
       "answer": "바람",
-      "hint": "눈에 보이지 않지만 시원하게 불어 바람개비를 돌리는 것은 바람이에요!",
+      "hint": "눈에 보이지 않지만 나뭇잎을 흔들고 연을 하늘 높이 띄워 주는 것을 떠올려 보세요.",
       "ttsKo": "나는 손도 발도 없지만 문을 흔들고 바람개비를 빙글빙글 돌릴 수 있어요. 나는 누구일까요?",
       "ttsEn": ""
     },
@@ -10997,7 +10997,7 @@ window.QUIZ_BANK = {
         "강아지"
       ],
       "answer": "그림자",
-      "hint": "빛이 비칠 때 생기고 어두워지면 사라지는 것은 그림자예요!",
+      "hint": "햇빛이나 불빛이 나를 비출 때 바닥에 생기는 검은 모양을 떠올려 보세요.",
       "ttsKo": "빛이 있을 때만 내 발밑에 따라다니다가, 깜깜한 방에 들어가면 사라지는 단짝은?",
       "ttsEn": ""
     },
@@ -11018,7 +11018,7 @@ window.QUIZ_BANK = {
         "⬇️"
       ],
       "answer": "⬅️",
-      "hint": "위 → 오른쪽 → 아래 다음에는 시계 방향인 왼쪽(⬅️)을 가리켜요!",
+      "hint": "화살표가 시계 바늘처럼 오른쪽으로 한 칸씩 돌고 있어요. 아래를 가리킨 다음에는 어느 쪽일까요?",
       "ttsKo": "화살표가 시계 방향으로 돌아가요! 빈칸에 올 화살표는?\n⬆️ 다음 ➡️ 다음 ⬇️ 다음 빈칸",
       "ttsEn": ""
     },
@@ -11060,7 +11060,7 @@ window.QUIZ_BANK = {
         "하얀색"
       ],
       "answer": "초록색",
-      "hint": "노란색과 파란색을 섞으면 나뭇잎 같은 초록색이 돼요!",
+      "hint": "나뭇잎이나 풀의 색을 떠올려 보세요. 노랑과 파랑 사이에 있는 색이에요.",
       "ttsKo": "노란 물감과 파란 물감을 팔레트에서 섞으면 어떤 색이 만들어질까요?",
       "ttsEn": ""
     },
@@ -11081,7 +11081,7 @@ window.QUIZ_BANK = {
         "회색"
       ],
       "answer": "주황색",
-      "hint": "빨간색과 노란색이 만나면 귤처럼 상큼한 주황색이 돼요!",
+      "hint": "귤이나 당근의 색을 떠올려 보세요. 빨강과 노랑 사이에 있는 색이에요.",
       "ttsKo": "빨간 물감과 노란 물감을 섞으면 어떤 따뜻한 색이 될까요?",
       "ttsEn": ""
     },
@@ -11102,7 +11102,7 @@ window.QUIZ_BANK = {
         "🟢5"
       ],
       "answer": "🔵4",
-      "hint": "색깔은 빨강·파랑이 번갈아 나오고 숫자는 1씩 커지므로 파랑 4(🔵4)예요!",
+      "hint": "색깔이 바뀌는 규칙과 숫자가 바뀌는 규칙을 따로 찾아보세요. 두 규칙을 모두 맞는 짝을 골라요.",
       "ttsKo": "두 가지 규칙이 함께 변해요! 빈칸에 알맞은 짝은?\n🔴1 다음 🔵2 다음 🔴3 다음 빈칸",
       "ttsEn": ""
     },
@@ -11165,7 +11165,7 @@ window.QUIZ_BANK = {
         "모두 공동 1등"
       ],
       "answer": "민수",
-      "hint": "민수 > 지영 > 준호 순서이므로 가장 빠른 1등은 민수예요!",
+      "hint": "두 문장을 이어서 빠른 순서대로 세 사람을 줄 세워 보세요.",
       "ttsKo": "세 친구의 달리기 결과예요: '민수는 지영이보다 빠르고, 지영이는 준호보다 빨라요.' 1등은 누구일까요?",
       "ttsEn": ""
     },
@@ -11186,7 +11186,7 @@ window.QUIZ_BANK = {
         "상자가 없다"
       ],
       "answer": "노란 상자",
-      "hint": "빨간 상자와 파란 상자에 모두 없으니 남은 노란 상자에 들어 있어요!",
+      "hint": "사탕이 없는 상자를 하나씩 지워 보세요. 남는 상자가 어디인지 찾아요.",
       "ttsKo": "세 상자 중 사탕은 빨간 상자에 없고, 파란 상자도 비어 있어요. 사탕은 어디에 있을까요? (상자는 빨강·파랑·노랑 3개)",
       "ttsEn": ""
     },
@@ -11207,7 +11207,7 @@ window.QUIZ_BANK = {
         "하트 배지"
       ],
       "answer": "황금 몬스터볼",
-      "hint": "둥근 모양이면서 전설 포켓몬과 4문제가 나오는 것은 황금 몬스터볼이에요!",
+      "hint": "단서 1로 둥근 모양만 남기고, 단서 2로 전설 포켓몬과 4문제가 나오는 것을 골라요.",
       "ttsKo": "두 가지 단서를 모두 만족하는 포켓몬 도구는? [단서 1: 둥근 공 모양이다 / 단서 2: 전설·희귀 포켓몬이 나오며 문제가 4개다]",
       "ttsEn": ""
     },
@@ -11249,7 +11249,7 @@ window.QUIZ_BANK = {
         "4개"
       ],
       "answer": "2개",
-      "hint": "두 겹으로 겹쳐진 상태에서 구멍을 1번 뚫었으므로 펼치면 2개가 돼요!",
+      "hint": "종이를 반으로 접으면 몇 겹이 되는지 생각해 보세요. 한 번 뚫으면 겹마다 구멍이 생겨요.",
       "ttsKo": "종이를 반으로 한 번 접고 가운데에 구멍을 1개 뚫은 뒤 다시 펼치면 구멍은 몇 개일까요?",
       "ttsEn": ""
     },
@@ -11270,7 +11270,7 @@ window.QUIZ_BANK = {
         "1칸"
       ],
       "answer": "2칸",
-      "hint": "낮에 3칸 올라갔다가 밤에 1칸 내려왔으므로 3 - 1 = 2칸 올라가 있어요!",
+      "hint": "낮에 올라간 칸에서 밤에 미끄러진 칸을 빼 보세요.",
       "ttsKo": "개구리가 낮에 3칸 올라가고 밤에 1칸 미끄러져요. 첫날 밤이 지나면 처음보다 몇 칸 올라가 있을까요?",
       "ttsEn": ""
     },
@@ -11291,7 +11291,7 @@ window.QUIZ_BANK = {
         "1조각"
       ],
       "answer": "3조각",
-      "hint": "1번 자르면 2조각, 한 번 더 잘라 총 2번 자르면 3조각으로 나뉘어요!",
+      "hint": "막대를 한 번 자르면 몇 조각이 되는지 먼저 생각하고, 한 번 더 자르면 몇 조각이 늘어나는지 세어 보세요.",
       "ttsKo": "나무 막대기 1개를 가위질하듯 2번 자르면 막대기는 모두 몇 조각이 될까요?",
       "ttsEn": ""
     },
@@ -11333,7 +11333,7 @@ window.QUIZ_BANK = {
         "12개"
       ],
       "answer": "10개",
-      "hint": "강아지 한 마리는 다리 4개(4+4=8), 오리는 다리 2개이므로 합하면 10개예요!",
+      "hint": "강아지 한 마리와 오리 한 마리의 다리가 각각 몇 개인지 먼저 생각하고 모두 더해 보세요.",
       "ttsKo": "강아지 2마리와 오리 1마리가 마당에 있어요. 다리는 모두 몇 개일까요?",
       "ttsEn": ""
     }
@@ -11355,7 +11355,7 @@ window.QUIZ_BANK = {
         "열 십"
       ],
       "answer": "한 일",
-      "hint": "손가락 하나처럼 가로선이 1개라서 '한 일(一)'이에요!",
+      "hint": "가로선이 몇 개인지 세어 보세요. 그 개수가 이 한자의 뜻이에요.",
       "ttsKo": "가로로 선을 한 번 그은 한자 '一'의 뜻과 음은?",
       "ttsEn": "",
       "hanjaChars": [
@@ -11378,7 +11378,7 @@ window.QUIZ_BANK = {
         "넉 사"
       ],
       "answer": "두 이",
-      "hint": "선이 2개 그려져 있어서 '두 이(二)'예요!",
+      "hint": "가로선이 몇 개인지 세어 보세요. 그 개수를 나타내는 한자예요.",
       "ttsKo": "가로선이 두 개 나란히 있는 한자 '二'의 뜻과 음은?",
       "ttsEn": "",
       "hanjaChars": [
@@ -11401,7 +11401,7 @@ window.QUIZ_BANK = {
         "일곱 칠"
       ],
       "answer": "석 삼",
-      "hint": "선이 3개 나란히 있어서 '석 삼(三)'이에요!",
+      "hint": "가로선의 개수를 세어 보세요. '셋'을 옛말로 무엇이라 했는지 떠올려 봐요.",
       "ttsKo": "가로선이 세 개 있는 한자 '三'의 뜻과 음은?",
       "ttsEn": "",
       "hanjaChars": [
@@ -11424,7 +11424,7 @@ window.QUIZ_BANK = {
         "아홉 구"
       ],
       "answer": "열 십",
-      "hint": "더하기 모양처럼 생긴 '十'은 숫자 10을 뜻하는 '열 십'이에요!",
+      "hint": "더하기 기호처럼 생긴 이 한자는 문제에 나온 숫자를 나타내요. 그 숫자를 우리말로 읽어 보세요.",
       "ttsKo": "가로와 세로가 반듯하게 만나는 숫자 10 한자 '十'의 뜻과 음은?",
       "ttsEn": "",
       "hanjaChars": [
@@ -11447,7 +11447,7 @@ window.QUIZ_BANK = {
         "七"
       ],
       "answer": "五",
-      "hint": "'五'가 숫자 5를 나타내는 '다섯 오'예요!",
+      "hint": "하나부터 차례로 숫자 한자를 떠올려 보세요. 四 다음에 오는 한자예요.",
       "ttsKo": "'다섯 오'에 알맞은 숫자 한자는 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -11470,7 +11470,7 @@ window.QUIZ_BANK = {
         "4획"
       ],
       "answer": "3획",
-      "hint": "위에서부터 차례대로 한 줄씩 그어 모두 3획으로 써요!",
+      "hint": "위에서 아래로 가로선을 하나씩 그을 때마다 한 획이에요. 선이 몇 개인지 세어 보세요.",
       "ttsKo": "한자 '三(석 삼)'은 모두 몇 번에 나누어 쓸까요(총 획수)?",
       "ttsEn": "",
       "hanjaChars": [
@@ -11541,7 +11541,7 @@ window.QUIZ_BANK = {
         "쇠 금"
       ],
       "answer": "달 월",
-      "hint": "밤하늘에 뜬 반달·초승달 모양을 본뜬 '달 월(月)'이에요!",
+      "hint": "밤하늘에 뜨는 것 가운데 초승달 모양인 것을 떠올려 보세요. 요일 이름에도 쓰여요.",
       "ttsKo": "초승달 모양을 본뜬 한자 '月'의 뜻과 음은?",
       "ttsEn": "",
       "hanjaChars": [
@@ -11564,7 +11564,7 @@ window.QUIZ_BANK = {
         "흙 토"
       ],
       "answer": "메 산",
-      "hint": "우뚝 솟은 산봉우리 세 개를 그린 글자가 '메 산(山)'이에요!",
+      "hint": "봉우리 세 개가 솟은 모양이에요. 옛말로 산을 '메'라고 불렀어요.",
       "ttsKo": "세 개의 봉우리가 솟아 있는 산 모양 한자 '山'의 뜻과 음은?",
       "ttsEn": "",
       "hanjaChars": [
@@ -11587,7 +11587,7 @@ window.QUIZ_BANK = {
         "나무 목"
       ],
       "answer": "내 천",
-      "hint": "물줄기 세 줄이 나란히 흐르는 모양인 '내 천(川)'이에요!",
+      "hint": "물줄기 세 줄이 나란히 흐르는 모양이에요. 시냇물을 옛말로 무엇이라 했는지 떠올려 보세요.",
       "ttsKo": "시냇물이 졸졸 흐르는 모습을 본뜬 한자 '川'의 뜻과 음은?",
       "ttsEn": "",
       "hanjaChars": [
@@ -11610,7 +11610,7 @@ window.QUIZ_BANK = {
         "흙 토"
       ],
       "answer": "불 화",
-      "hint": "장작불 위로 불똥이 튀며 타오르는 '불 화(火)'예요!",
+      "hint": "불꽃이 타오르는 모양이에요. 요일 이름 가운데 불과 관계있는 요일을 떠올려 보세요.",
       "ttsKo": "타오르는 불꽃 모양을 본뜬 한자 '火'의 뜻과 음은?",
       "ttsEn": "",
       "hanjaChars": [
@@ -11633,7 +11633,7 @@ window.QUIZ_BANK = {
         "날 일"
       ],
       "answer": "물 수",
-      "hint": "수요일 할 때 쓰는 시원한 '물 수(水)'예요!",
+      "hint": "물줄기가 흐르는 모양이에요. 요일 이름 가운데 물과 관계있는 요일을 떠올려 보세요.",
       "ttsKo": "흐르는 물줄기 모양을 본뜬 한자 '水'의 뜻과 음은?",
       "ttsEn": "",
       "hanjaChars": [
@@ -11656,7 +11656,7 @@ window.QUIZ_BANK = {
         "메 산"
       ],
       "answer": "나무 목",
-      "hint": "줄기와 가지, 뿌리 모양을 그대로 본뜬 '나무 목(木)'이에요!",
+      "hint": "줄기와 가지, 뿌리가 보이는 모양이에요. 요일 이름 가운데 나무와 관계있는 요일을 떠올려 보세요.",
       "ttsKo": "뿌리와 가지를 뻗은 나무 모양 한자 '木'의 뜻과 음은?",
       "ttsEn": "",
       "hanjaChars": [
@@ -11679,7 +11679,7 @@ window.QUIZ_BANK = {
         "산천"
       ],
       "answer": "산수",
-      "hint": "메 산(山)과 물 수(水)가 만나 '산수'라고 읽어요!",
+      "hint": "앞 글자 山의 음과 뒤 글자 水의 음을 차례로 이어 읽어 보세요.",
       "ttsKo": "산과 물을 아울러 부르는 두 글자 한자어 '山水'는 어떻게 읽을까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -11703,7 +11703,7 @@ window.QUIZ_BANK = {
         "임금 왕"
       ],
       "answer": "사람 인",
-      "hint": "사람이 걸어가는 옆모습을 본뜬 '사람 인(人)'이에요!",
+      "hint": "두 다리로 걸어가는 옆모습을 본뜬 글자예요. 누구의 모습인지 떠올려 보세요.",
       "ttsKo": "두 다리로 당당히 서 있는 사람의 모습을 본뜬 한자 '人'의 뜻과 음은?",
       "ttsEn": "",
       "hanjaChars": [
@@ -11726,7 +11726,7 @@ window.QUIZ_BANK = {
         "아우 제"
       ],
       "answer": "아비 부",
-      "hint": "부모님(父母)의 앞 글자인 '아비 부(父)'예요!",
+      "hint": "'부모'라는 낱말의 앞 글자예요. 아버지를 옛말로 무엇이라 했는지 생각해 보세요.",
       "ttsKo": "아버지를 뜻하는 한자 '父'의 뜻과 음은?",
       "ttsEn": "",
       "hanjaChars": [
@@ -11749,7 +11749,7 @@ window.QUIZ_BANK = {
         "아들 자"
       ],
       "answer": "어미 모",
-      "hint": "부모님(父母)의 뒤 글자인 '어미 모(母)'예요!",
+      "hint": "'부모'라는 낱말의 뒤 글자예요. 어머니를 옛말로 무엇이라 했는지 생각해 보세요.",
       "ttsKo": "아기를 따뜻하게 품어 기르는 어머니 한자 '母'의 뜻과 음은?",
       "ttsEn": "",
       "hanjaChars": [
@@ -11772,7 +11772,7 @@ window.QUIZ_BANK = {
         "부자"
       ],
       "answer": "부모",
-      "hint": "아비 부(父) + 어미 모(母) = '부모'예요!",
+      "hint": "아버지를 뜻하는 父의 음과 어머니를 뜻하는 母의 음을 차례로 이어 읽어 보세요.",
       "ttsKo": "아버지와 어머니를 함께 부르는 한자어 '父母'의 바른 독음은?",
       "ttsEn": "",
       "hanjaChars": [
@@ -11796,7 +11796,7 @@ window.QUIZ_BANK = {
         "흙 토"
       ],
       "answer": "임금 왕",
-      "hint": "하늘·땅·사람을 잇는 '임금 왕(王)'이에요!",
+      "hint": "가로선 세 개가 하늘·사람·땅을, 세로선이 그것을 잇는 사람을 나타내요. 나라를 다스리는 사람이에요.",
       "ttsKo": "임금님을 뜻하는 한자 '王'의 뜻과 음은?",
       "ttsEn": "",
       "hanjaChars": [
@@ -11843,7 +11843,7 @@ window.QUIZ_BANK = {
         "위 상"
       ],
       "answer": "큰 대",
-      "hint": "몸을 활짝 크게 벌린 모습이라 '큰 대(大)'예요!",
+      "hint": "사람이 팔다리를 활짝 벌린 모습이에요. 小와 반대되는 뜻을 생각해 보세요.",
       "ttsKo": "사람이 양팔과 다리를 크게 벌리고 선 모양 한자 '大'의 뜻과 음은?",
       "ttsEn": "",
       "hanjaChars": [
@@ -11866,7 +11866,7 @@ window.QUIZ_BANK = {
         "적을 소"
       ],
       "answer": "작을 소",
-      "hint": "'큰 대(大)'의 반대 뜻을 가진 '작을 소(小)'예요!",
+      "hint": "알갱이 세 개로 크기가 어떠한지 나타낸 글자예요. 大와 반대되는 뜻을 생각해 보세요.",
       "ttsKo": "작은 알갱이 세 개로 작음을 나타낸 한자 '小'의 뜻과 음은?",
       "ttsEn": "",
       "hanjaChars": [
@@ -11937,7 +11937,7 @@ window.QUIZ_BANK = {
         "북녘 북"
       ],
       "answer": "동녘 동",
-      "hint": "나무(木) 뒤로 해(日)가 떠오르는 모습을 합친 '동녘 동(東)'이에요!",
+      "hint": "나무(木) 사이로 해(日)가 떠오르는 모습이에요. 해가 뜨는 방향을 떠올려 보세요.",
       "ttsKo": "해가 떠오르는 쪽인 동쪽을 나타내는 한자 '東'의 뜻과 음은?",
       "ttsEn": "",
       "hanjaChars": [
@@ -12008,7 +12008,7 @@ window.QUIZ_BANK = {
         "날 일"
       ],
       "answer": "가운데 중",
-      "hint": "네모의 정가운데를 가리키는 '가운데 중(中)'이에요!",
+      "hint": "네모의 한가운데를 세로줄이 꿰뚫고 있어요. 줄이 지나는 자리가 어디인지 생각해 보세요.",
       "ttsKo": "한가운데를 세로줄이 꿰뚫고 있는 한자 '中'의 뜻과 음은?",
       "ttsEn": "",
       "hanjaChars": [
@@ -12031,7 +12031,7 @@ window.QUIZ_BANK = {
         "문 문"
       ],
       "answer": "바깥 외",
-      "hint": "외출(外出), 야외 할 때 쓰는 '바깥 외(外)'예요!",
+      "hint": "'외출', '야외'에 들어가는 글자예요. 집 밖으로 나가는 것을 떠올려 보세요.",
       "ttsKo": "집이나 교실의 바깥을 뜻하는 한자 '外'의 뜻과 음은?",
       "ttsEn": "",
       "hanjaChars": [
@@ -12054,7 +12054,7 @@ window.QUIZ_BANK = {
         "글월 문"
       ],
       "answer": "배울 학",
-      "hint": "학생(學生), 학교(學校)에 들어가는 '배울 학(學)'이에요!",
+      "hint": "'학생', '학교'의 앞 글자예요. 학생이 학교에서 하는 일을 떠올려 보세요.",
       "ttsKo": "배우고 익힌다는 뜻의 한자 '學'의 뜻과 음은?",
       "ttsEn": "",
       "hanjaChars": [
@@ -12101,7 +12101,7 @@ window.QUIZ_BANK = {
         "학생"
       ],
       "answer": "학교",
-      "hint": "배울 학(學) + 학교 교(校)가 만나 '학교'라고 읽어요!",
+      "hint": "앞 글자 學의 음과 뒤 글자 校의 음을 차례로 이어 읽어 보세요. 우리가 매일 가는 곳이에요.",
       "ttsKo": "우리가 매일 즐겁게 다니는 배움터 '學校'는 어떻게 읽을까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -12125,7 +12125,7 @@ window.QUIZ_BANK = {
         "입 구"
       ],
       "answer": "문 문",
-      "hint": "대문이나 교문처럼 양쪽 문짝을 그린 '문 문(門)'이에요!",
+      "hint": "양쪽으로 여닫는 문짝 두 개를 그린 모양이에요. 뜻과 음이 같은 글자예요.",
       "ttsKo": "양쪽으로 여닫는 문 모양을 그대로 본뜬 한자 '門'의 뜻과 음은?",
       "ttsEn": "",
       "hanjaChars": [
@@ -12148,7 +12148,7 @@ window.QUIZ_BANK = {
         "5획"
       ],
       "answer": "3획",
-      "hint": "가로획(一) → 왼쪽 삐침(丿) → 오른쪽 파임(乀) 순서로 모두 3획이에요!",
+      "hint": "가로획을 먼저 긋고, 왼쪽으로 삐치고, 오른쪽으로 내리그어요. 손을 몇 번 떼는지 세어 보세요.",
       "ttsKo": "한자 '大(큰 대)'는 모두 몇 획으로 쓸까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -12194,7 +12194,7 @@ window.QUIZ_BANK = {
         "가운데 중"
       ],
       "answer": "나라 국",
-      "hint": "국기, 애국가 할 때 쓰는 '나라 국(國)'이에요!",
+      "hint": "'국기', '애국가'에 들어가는 글자예요. 성벽으로 둘러싸인 땅을 떠올려 보세요.",
       "ttsKo": "성벽으로 둘러싸인 나라를 뜻하는 한자 '國'의 뜻과 음은?",
       "ttsEn": "",
       "hanjaChars": [
@@ -12217,7 +12217,7 @@ window.QUIZ_BANK = {
         "외국"
       ],
       "answer": "한국",
-      "hint": "한국 한(韓) + 나라 국(國) = '한국'이에요!",
+      "hint": "앞 글자 韓의 음과 뒤 글자 國의 음을 이어 읽어 보세요. 우리나라를 부르는 이름이에요.",
       "ttsKo": "우리나라를 두 글자 한자어로 쓴 '韓國'의 바른 독음은?",
       "ttsEn": "",
       "hanjaChars": [
@@ -12241,7 +12241,7 @@ window.QUIZ_BANK = {
         "검을 흑"
       ],
       "answer": "푸를 청",
-      "hint": "맑고 푸른 색을 뜻하는 '푸를 청(靑)'이에요!",
+      "hint": "맑은 하늘이나 바다의 색을 떠올려 보세요. '청바지'의 앞 글자와 음이 같아요.",
       "ttsKo": "한국 표준 자형으로 쓴 푸른 하늘빛 한자 '靑'의 뜻과 음은?",
       "ttsEn": "",
       "hanjaChars": [
@@ -12264,7 +12264,7 @@ window.QUIZ_BANK = {
         "일백 백"
       ],
       "answer": "흰 백",
-      "hint": "백구(하얀 강아지), 백지 할 때 쓰는 '흰 백(白)'이에요!",
+      "hint": "하얀 눈과 구름의 색을 뜻해요. '백지', '백설 공주'에 들어가는 글자예요.",
       "ttsKo": "하얀 눈이나 흰 구름의 색을 뜻하는 한자 '白'의 뜻과 음은?",
       "ttsEn": "",
       "hanjaChars": [
@@ -12311,7 +12311,7 @@ window.QUIZ_BANK = {
         "우리나라"
       ],
       "answer": "대한민국",
-      "hint": "큰 대(大) · 한국 한(韓) · 백성 민(民) · 나라 국(國) = 대한민국!",
+      "hint": "大·韓·民·國 네 글자의 음을 하나씩 떠올린 다음 차례대로 이어 읽어 보세요.",
       "ttsKo": "'大韓民國' 네 글자를 소리 내어 바르게 읽은 것은?",
       "ttsEn": "",
       "hanjaChars": [
@@ -12337,7 +12337,7 @@ window.QUIZ_BANK = {
         "문 문"
       ],
       "answer": "집 가",
-      "hint": "지붕 아래 가족이 모여 사는 '집 가(家)'예요!",
+      "hint": "지붕(宀) 아래에서 가족이 함께 사는 곳을 떠올려 보세요. '가족'의 앞 글자예요.",
       "ttsKo": "[준7급] 한자 '家'의 알맞은 뜻과 음은 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -12360,7 +12360,7 @@ window.QUIZ_BANK = {
         "사람 인"
       ],
       "answer": "사내 남",
-      "hint": "밭(田)에서 힘(力)을 쓰는 '사내 남(男)'이에요!",
+      "hint": "밭(田)에서 힘(力)을 써서 일하는 사람을 나타낸 글자예요. 女와 짝이 되는 뜻이에요.",
       "ttsKo": "[준7급] 한자 '男'의 알맞은 뜻과 음은 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -12383,7 +12383,7 @@ window.QUIZ_BANK = {
         "임금 왕"
       ],
       "answer": "아들 자",
-      "hint": "두 팔을 벌린 어린아이 모양인 '아들 자(子)'예요!",
+      "hint": "두 팔을 벌린 어린아이 모양이에요. 부모에게서 태어난 사내아이를 떠올려 보세요.",
       "ttsKo": "[준7급] 한자 '子'의 알맞은 뜻과 음은 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -12406,7 +12406,7 @@ window.QUIZ_BANK = {
         "마음 심"
       ],
       "answer": "손 수",
-      "hint": "다섯 손가락 모양을 본뜬 '손 수(手)'예요!",
+      "hint": "다섯 손가락을 펼친 모양을 본떴어요. 몸에서 물건을 잡는 부분이에요.",
       "ttsKo": "[준7급] 한자 '手'의 알맞은 뜻과 음은 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -12429,7 +12429,7 @@ window.QUIZ_BANK = {
         "설 립"
       ],
       "answer": "발 족",
-      "hint": "무릎과 발바닥 모양을 합친 '발 족(足)'이에요!",
+      "hint": "무릎과 발바닥 모양을 합친 글자예요. 몸에서 걸을 때 쓰는 부분이에요.",
       "ttsKo": "[준7급] 한자 '足'의 알맞은 뜻과 음은 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -12452,7 +12452,7 @@ window.QUIZ_BANK = {
         "왼 좌"
       ],
       "answer": "윗 상",
-      "hint": "기준선보다 위쪽을 가리키는 '윗 상(上)'이에요!",
+      "hint": "기준선 위에 짧은 획이 있어요. 기준보다 어느 쪽을 가리키는지 생각해 보세요.",
       "ttsKo": "[준7급] 한자 '上'의 알맞은 뜻과 음은 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -12475,7 +12475,7 @@ window.QUIZ_BANK = {
         "안 내"
       ],
       "answer": "아래 하",
-      "hint": "기준선보다 아래쪽을 가리키는 '아래 하(下)'예요!",
+      "hint": "기준선 아래에 짧은 획이 있어요. 上과 반대되는 쪽을 생각해 보세요.",
       "ttsKo": "[준7급] 한자 '下'의 알맞은 뜻과 음은 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -12498,7 +12498,7 @@ window.QUIZ_BANK = {
         "뒤 후"
       ],
       "answer": "왼 좌",
-      "hint": "왼손에 공구(工)를 쥔 모습에서 온 '왼 좌(左)'예요!",
+      "hint": "공구(工)를 쥔 손을 나타낸 글자예요. 右와 반대되는 쪽을 생각해 보세요.",
       "ttsKo": "[준7급] 한자 '左'의 알맞은 뜻과 음은 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -12521,7 +12521,7 @@ window.QUIZ_BANK = {
         "아래 하"
       ],
       "answer": "오른 우",
-      "hint": "오른손과 입(口)이 합쳐진 '오른 우(右)'예요!",
+      "hint": "손과 입(口)을 합친 글자예요. 밥 먹을 때 숟가락을 쥐는 손을 떠올려 보세요.",
       "ttsKo": "[준7급] 한자 '右'의 알맞은 뜻과 음은 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -12544,7 +12544,7 @@ window.QUIZ_BANK = {
         "움직일 동"
       ],
       "answer": "설 립",
-      "hint": "땅 위에 두 다리로 반듯하게 선 모습인 '설 립(立)'이에요!",
+      "hint": "땅 위에 두 다리로 반듯하게 버티고 있는 사람의 모습이에요. 그 자세를 떠올려 보세요.",
       "ttsKo": "[준7급] 한자 '立'의 알맞은 뜻과 음은 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -12567,7 +12567,7 @@ window.QUIZ_BANK = {
         "편안 안"
       ],
       "answer": "효도 효",
-      "hint": "어른(老)을 아들(子)이 잘 모시는 '효도 효(孝)'예요!",
+      "hint": "늙은 어른(耂) 아래에 아들(子)이 받치고 있어요. 부모님을 잘 모시는 마음을 생각해 보세요.",
       "ttsKo": "[준7급] 한자 '孝'의 알맞은 뜻과 음은 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -12638,7 +12638,7 @@ window.QUIZ_BANK = {
         "下"
       ],
       "answer": "後",
-      "hint": "앞(前)과 뒤(後)를 합쳐 전후(前後)라고 읽어요!",
+      "hint": "앞과 뒤를 합쳐 부르는 낱말 '전후'를 떠올려 보세요. 보기 가운데 뒤쪽을 뜻하는 글자를 찾아요.",
       "ttsKo": "'앞 전(前)'의 반대 뜻을 가진 '뒤 후' 한자는 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -12662,7 +12662,7 @@ window.QUIZ_BANK = {
         "門"
       ],
       "answer": "內",
-      "hint": "안(內)과 밖(外)을 합치면 내외(內外)·실내외가 돼요!",
+      "hint": "안과 밖을 합쳐 부르는 낱말 '내외'를 떠올려 보세요. 보기 가운데 안쪽을 뜻하는 글자를 찾아요.",
       "ttsKo": "'바깥 외(外)'와 반대되는 '안 내' 한자는 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -12686,7 +12686,7 @@ window.QUIZ_BANK = {
         "남녀"
       ],
       "answer": "수족",
-      "hint": "손 수(手) + 발 족(足) = 수족(手足)이에요!",
+      "hint": "손을 뜻하는 手의 음과 발을 뜻하는 足의 음을 차례로 이어 읽어 보세요.",
       "ttsKo": "손과 발을 함께 부르는 한자어 '手足'은 어떻게 읽을까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -12710,7 +12710,7 @@ window.QUIZ_BANK = {
         "하늘"
       ],
       "answer": "집",
-      "hint": "'집 가(家)'는 가족이 함께 사는 집을 뜻해요!",
+      "hint": "家口와 家族은 함께 사는 사람들을 뜻해요. 그 사람들이 함께 사는 곳을 떠올려 보세요.",
       "ttsKo": "우리 집 식구를 뜻하는 '家口'나 '家族'에 들어가는 '家'의 뜻은?",
       "ttsEn": "",
       "hanjaChars": [
@@ -12733,7 +12733,7 @@ window.QUIZ_BANK = {
         "마당 장"
       ],
       "answer": "스스로 자",
-      "hint": "'스스로 자(自)' + '설 립(立)' = 스스로 서는 자립이에요!",
+      "hint": "자립은 남에게 기대지 않고 혼자 힘으로 선다는 뜻이에요. '자기 힘으로'를 다르게 말해 보세요.",
       "ttsKo": "스스로의 힘으로 해낸다는 뜻의 '自立(자립)'에서 '自'의 뜻과 음은?",
       "ttsEn": "",
       "hanjaChars": [
@@ -12757,7 +12757,7 @@ window.QUIZ_BANK = {
         "성 성"
       ],
       "answer": "사이 간",
-      "hint": "문(門) 틈으로 해(日)가 비치는 '사이 간(間)'이에요!",
+      "hint": "문(門) 틈으로 해(日)가 비치는 모양이에요. 두 문짝 틈새를 뜻하는 말을 떠올려 보세요.",
       "ttsKo": "방과 방의 사이나 시간의 틈을 뜻하는 '時間(시간)'의 '間' 뜻과 음은?",
       "ttsEn": "",
       "hanjaChars": [
@@ -12780,7 +12780,7 @@ window.QUIZ_BANK = {
         "내 천"
       ],
       "answer": "강 강",
-      "hint": "물(氵)이 넓게 흐르는 큰 '강 강(江)'이에요!",
+      "hint": "물(氵)이 넓게 흐르는 곳이에요. 우리나라 한가운데를 흐르는 '한○'을 떠올려 보세요.",
       "ttsKo": "[준7급] 한자 '江'의 알맞은 뜻과 음은 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -12803,7 +12803,7 @@ window.QUIZ_BANK = {
         "빌 공"
       ],
       "answer": "바다 해",
-      "hint": "물(氵)이 늘(每) 가득 모여 있는 넓은 '바다 해(海)'예요!",
+      "hint": "물(氵)이 늘(每) 가득 모여 있는 넓은 곳이에요. 동해, 서해를 떠올려 보세요.",
       "ttsKo": "[준7급] 한자 '海'의 알맞은 뜻과 음은 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -12826,7 +12826,7 @@ window.QUIZ_BANK = {
         "하늘 천"
       ],
       "answer": "빌 공",
-      "hint": "텅 비어 있는 공간과 하늘을 뜻하는 '빌 공(空)'이에요!",
+      "hint": "속이 텅 빈 것을 뜻해요. '공기', '공간'의 앞 글자예요.",
       "ttsKo": "[준7급] 한자 '空'의 알맞은 뜻과 음은 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -12849,7 +12849,7 @@ window.QUIZ_BANK = {
         "기운 기"
       ],
       "answer": "번개 전",
-      "hint": "구름 속에서 번쩍 치는 '번개 전(電)'! 전기·전화에 쓰여요.",
+      "hint": "비(雨) 내리는 구름 속에서 번쩍 치는 것을 나타내요. '전기', '전화'의 앞 글자예요.",
       "ttsKo": "[준7급] 한자 '電'의 알맞은 뜻과 음은 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -12872,7 +12872,7 @@ window.QUIZ_BANK = {
         "해 년"
       ],
       "answer": "때 시",
-      "hint": "해(日)의 움직임으로 시간을 재는 '때 시(時)'예요!",
+      "hint": "해(日)의 움직임으로 시간을 재는 글자예요. '시간', '시계'의 앞 글자예요.",
       "ttsKo": "[준7급] 한자 '時'의 알맞은 뜻과 음은 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -12895,7 +12895,7 @@ window.QUIZ_BANK = {
         "아침 조"
       ],
       "answer": "낮 오",
-      "hint": "해가 가장 높이 뜬 정오(正午)를 뜻하는 '낮 오(午)'예요!",
+      "hint": "해가 가장 높이 뜬 '정오'의 뒤 글자예요. 하루 가운데 언제인지 떠올려 보세요.",
       "ttsKo": "[준7급] 한자 '午'의 알맞은 뜻과 음은 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -12918,7 +12918,7 @@ window.QUIZ_BANK = {
         "집 가"
       ],
       "answer": "밥 식",
-      "hint": "맛있는 밥과 음식을 먹는 '밥 식(食)·먹을 식'이에요!",
+      "hint": "'식사', '음식'에 들어가는 글자예요. 우리가 하루 세 번 먹는 것을 떠올려 보세요.",
       "ttsKo": "[준7급] 한자 '食'의 알맞은 뜻과 음은 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -12941,7 +12941,7 @@ window.QUIZ_BANK = {
         "마당 장"
       ],
       "answer": "수레 차",
-      "hint": "바퀴 달린 수레와 자동차를 본뜬 '수레 차(車)'예요!",
+      "hint": "바퀴 달린 탈것을 위에서 본 모양이에요. '자동차'의 끝 글자예요.",
       "ttsKo": "[준7급] 한자 '車'의 알맞은 뜻과 음은 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -12964,7 +12964,7 @@ window.QUIZ_BANK = {
         "강 강"
       ],
       "answer": "길 도",
-      "hint": "사람과 차가 다니는 '길 도(道)'! 도로·인도에 쓰여요.",
+      "hint": "사람과 차가 다니는 곳이에요. '도로', '인도'에 들어가는 글자예요.",
       "ttsKo": "[준7급] 한자 '道'의 알맞은 뜻과 음은 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -12987,7 +12987,7 @@ window.QUIZ_BANK = {
         "마을 촌"
       ],
       "answer": "농사 농",
-      "hint": "논밭에서 곡식을 가꾸는 '농사 농(農)'이에요!",
+      "hint": "논밭에서 곡식을 가꾸는 일을 뜻해요. '농부'의 앞 글자예요.",
       "ttsKo": "[준7급] 한자 '農'의 알맞은 뜻과 음은 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -13010,7 +13010,7 @@ window.QUIZ_BANK = {
         "국기"
       ],
       "answer": "공기",
-      "hint": "빌 공(空) + 기운 기(氣) = 숨 쉬는 '공기'예요!",
+      "hint": "앞 글자 空의 음과 뒤 글자 氣의 음을 차례로 이어 읽어 보세요. 우리가 숨 쉴 때 들이마시는 것이에요.",
       "ttsKo": "우리가 숨 쉬는 '空氣'는 어떻게 읽을까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -13058,7 +13058,7 @@ window.QUIZ_BANK = {
         "내일"
       ],
       "answer": "매일",
-      "hint": "매양 매(每) + 날 일(日) = 날마다 '매일'이에요!",
+      "hint": "앞 글자 每의 음과 뒤 글자 日의 음을 이어 읽어 보세요. 日이 날을 뜻한다는 것도 떠올려 봐요.",
       "ttsKo": "날마다 빠짐없이라는 뜻의 한자어 '每日'은 어떻게 읽을까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -13131,7 +13131,7 @@ window.QUIZ_BANK = {
         "대답 답"
       ],
       "answer": "기록할 기",
-      "hint": "말씀(言)을 잊지 않게 적어 두는 '기록할 기(記)'예요!",
+      "hint": "말씀(言)을 잊지 않게 적어 둔다는 뜻이에요. '일기'의 뒤 글자예요.",
       "ttsKo": "[준7급] 한자 '記'의 알맞은 뜻과 음은 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -13154,7 +13154,7 @@ window.QUIZ_BANK = {
         "일 사"
       ],
       "answer": "이름 명",
-      "hint": "저녁(夕)에 입(口)으로 불러 확인하던 '이름 명(名)'이에요!",
+      "hint": "저녁(夕)에 어두워 입(口)으로 불러 누구인지 알린 데서 온 글자예요. 사람마다 하나씩 있는 것이에요.",
       "ttsKo": "[준7급] 한자 '名'의 알맞은 뜻과 음은 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -13177,7 +13177,7 @@ window.QUIZ_BANK = {
         "배울 학"
       ],
       "answer": "말씀 화",
-      "hint": "정답게 이야기를 나누는 '말씀 화(話)'! 대화·동화에 쓰여요.",
+      "hint": "말씀(言)과 혀(舌)를 합친 글자예요. '대화', '동화'의 뒤 글자예요.",
       "ttsKo": "[준7급] 한자 '話'의 알맞은 뜻과 음은 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -13200,7 +13200,7 @@ window.QUIZ_BANK = {
         "일 사"
       ],
       "answer": "대답 답",
-      "hint": "물음에 알맞게 답하는 '대답 답(答)'! 정답(正答)에 쓰여요.",
+      "hint": "물음에 알맞게 말하는 것을 뜻해요. 문제를 맞힌 것을 '정○'이라고 해요.",
       "ttsKo": "[준7급] 한자 '答'의 알맞은 뜻과 음은 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -13223,7 +13223,7 @@ window.QUIZ_BANK = {
         "살 활"
       ],
       "answer": "움직일 동",
-      "hint": "무거운 것(重)을 힘(力)주어 옮기는 '움직일 동(動)'이에요!",
+      "hint": "무거운 것(重)을 힘(力)주어 옮기는 모습이에요. '운동', '동물'에 들어가는 글자예요.",
       "ttsKo": "[준7급] 한자 '動'의 알맞은 뜻과 음은 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -13246,7 +13246,7 @@ window.QUIZ_BANK = {
         "일 사"
       ],
       "answer": "힘 력",
-      "hint": "팔의 불끈 솟은 근육 모양을 본뜬 '힘 력(力)'이에요!",
+      "hint": "팔에 불끈 솟은 근육 모양을 본떴어요. 무거운 것을 들 때 쓰는 것이에요.",
       "ttsKo": "[준7급] 한자 '力'의 알맞은 뜻과 음은 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -13269,7 +13269,7 @@ window.QUIZ_BANK = {
         "움직일 동"
       ],
       "answer": "살 활",
-      "hint": "물(氵)이 흘러 생기가 도는 '살 활(活)'! 생활·활동에 쓰여요.",
+      "hint": "물(氵)이 흘러 생기가 도는 모습이에요. '생활', '활동'에 들어가는 글자예요.",
       "ttsKo": "[준7급] 한자 '活'의 알맞은 뜻과 음은 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -13292,7 +13292,7 @@ window.QUIZ_BANK = {
         "온전 전"
       ],
       "answer": "편안 안",
-      "hint": "집(宀) 안에 있어 마음이 놓이는 '편안 안(安)'이에요!",
+      "hint": "지붕(宀) 아래 여자(女)가 있어 마음이 놓이는 모습이에요. '안전', '안심'의 앞 글자예요.",
       "ttsKo": "[준7급] 한자 '安'의 알맞은 뜻과 음은 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -13315,7 +13315,7 @@ window.QUIZ_BANK = {
         "모 방"
       ],
       "answer": "바를 정",
-      "hint": "비뚤어지지 않고 옳은 '바를 정(正)'! 정직·정답에 쓰여요.",
+      "hint": "비뚤어지지 않고 옳다는 뜻이에요. '정직', '정답'의 앞 글자예요.",
       "ttsKo": "[준7급] 한자 '正'의 알맞은 뜻과 음은 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -13338,7 +13338,7 @@ window.QUIZ_BANK = {
         "먼저 선"
       ],
       "answer": "아닐 불",
-      "hint": "'그것이 아니다'라고 부정할 때 쓰는 '아닐 불(不/부)'이에요!",
+      "hint": "'그렇지 않다'고 할 때 쓰는 글자예요. '불만', '불편'의 앞 글자예요.",
       "ttsKo": "[준7급] 한자 '不'의 알맞은 뜻과 음은 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -13361,7 +13361,7 @@ window.QUIZ_BANK = {
         "대화"
       ],
       "answer": "정답",
-      "hint": "바를 정(正) + 대답 답(答) = 바른 답 '정답'이에요!",
+      "hint": "앞 글자 正의 음과 뒤 글자 答의 음을 차례로 이어 읽어 보세요.",
       "ttsKo": "문제의 바른 답을 뜻하는 한자어 '正答'은 어떻게 읽을까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -13385,7 +13385,7 @@ window.QUIZ_BANK = {
         "전력"
       ],
       "answer": "안전",
-      "hint": "편안 안(安) + 온전 전(全) = '안전(安全)'이에요!",
+      "hint": "앞 글자 安의 음과 뒤 글자 全의 음을 차례로 이어 읽어 보세요.",
       "ttsKo": "위험하지 않고 편안하며 온전하다는 뜻의 '安全'은 어떻게 읽을까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -13409,7 +13409,7 @@ window.QUIZ_BANK = {
         "활동"
       ],
       "answer": "정직",
-      "hint": "바를 정(正) + 곧을 직(直) = 바르고 곧은 '정직'이에요!",
+      "hint": "앞 글자 正의 음과 뒤 글자 直의 음을 차례로 이어 읽어 보세요.",
       "ttsKo": "거짓이 없이 마음이 바르고 곧다는 뜻의 '正直'은 어떻게 읽을까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -13433,7 +13433,7 @@ window.QUIZ_BANK = {
         "해강"
       ],
       "answer": "한강",
-      "hint": "한수 한(漢) + 강 강(江) = '한강'이에요!",
+      "hint": "앞 글자 漢은 '한자'의 앞 글자와 음이 같아요. 뒤 글자 江의 음을 이어 붙여 읽어 보세요.",
       "ttsKo": "서울을 가로지르는 큰 강이자 한자(漢字)에도 쓰이는 '漢江'의 독음은?",
       "ttsEn": "",
       "hanjaChars": [
@@ -13457,7 +13457,7 @@ window.QUIZ_BANK = {
         "일어날 기"
       ],
       "answer": "기록할 기",
-      "hint": "날 일(日) + 기록할 기(記) = 날마다 기록하는 일기예요!",
+      "hint": "일기는 그날 있었던 일을 공책에 적는 거예요. '적어 둔다'와 같은 뜻의 말을 보기에서 찾아요.",
       "ttsKo": "하루에 있었던 일을 적어 두는 공책인 '日記(일기)'에 쓰인 '記'의 뜻은?",
       "ttsEn": "",
       "hanjaChars": [
@@ -13481,7 +13481,7 @@ window.QUIZ_BANK = {
         "3획"
       ],
       "answer": "5획",
-      "hint": "위 가로획(1) → 가운데 세로(2) → 짧은 가로(3) → 왼쪽 세로(4) → 아래 긴 가로(5)로 총 5획이에요!",
+      "hint": "보기 옆 괄호에 쓰는 순서가 나와 있어요. 가로와 세로를 하나씩 짚으며 세어 보세요.",
       "ttsKo": "'바를 정(正)' 한자는 모두 몇 획으로 쓸까요? (一 · 丨 · 一 · 丨 · 一)",
       "ttsEn": "",
       "hanjaChars": [
@@ -13504,7 +13504,7 @@ window.QUIZ_BANK = {
         "겨울 동"
       ],
       "answer": "봄 춘",
-      "hint": "따뜻한 해(日) 아래 새싹이 돋아나는 '봄 춘(春)'이에요!",
+      "hint": "따뜻한 해(日) 아래 새싹이 돋는 계절이에요. 사계절 가운데 첫 번째 계절이에요.",
       "ttsKo": "[7급] 한자 '春'의 알맞은 뜻과 음은 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -13527,7 +13527,7 @@ window.QUIZ_BANK = {
         "겨울 동"
       ],
       "answer": "여름 하",
-      "hint": "해가 뜨겁게 내리쬐는 계절인 '여름 하(夏)'예요!",
+      "hint": "해가 뜨겁게 내리쬐는 계절이에요. 사계절 가운데 두 번째 계절이에요.",
       "ttsKo": "[7급] 한자 '夏'의 알맞은 뜻과 음은 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -13550,7 +13550,7 @@ window.QUIZ_BANK = {
         "겨울 동"
       ],
       "answer": "가을 추",
-      "hint": "벼(禾)가 불빛(火)처럼 노랗게 익는 '가을 추(秋)'예요!",
+      "hint": "벼(禾)가 불빛(火)처럼 노랗게 익는 계절이에요. 추석이 있는 계절이에요.",
       "ttsKo": "[7급] 한자 '秋'의 알맞은 뜻과 음은 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -13573,7 +13573,7 @@ window.QUIZ_BANK = {
         "가을 추"
       ],
       "answer": "겨울 동",
-      "hint": "아래에 얼음(冫) 두 점이 얼어붙은 추운 '겨울 동(冬)'이에요!",
+      "hint": "아래에 얼음(冫)을 뜻하는 두 점이 있어요. 눈이 내리는 계절을 떠올려 보세요.",
       "ttsKo": "[7급] 한자 '冬'의 알맞은 뜻과 음은 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -13596,7 +13596,7 @@ window.QUIZ_BANK = {
         "큰 대"
       ],
       "answer": "하늘 천",
-      "hint": "큰 사람(大) 머리 위 가장 높은 곳을 뜻하는 '하늘 천(天)'이에요!",
+      "hint": "큰 사람(大) 머리 위에 가로선이 하나 더 있어요. 머리 위 가장 높은 곳을 떠올려 보세요.",
       "ttsKo": "[7급] 한자 '天'의 알맞은 뜻과 음은 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -13619,7 +13619,7 @@ window.QUIZ_BANK = {
         "바다 해"
       ],
       "answer": "땅 지",
-      "hint": "흙(土)이 넓게 펼쳐진 대지를 뜻하는 '땅 지(地)'예요!",
+      "hint": "흙(土)이 넓게 펼쳐진 곳을 뜻해요. 天과 짝이 되는 뜻이에요.",
       "ttsKo": "[7급] 한자 '地'의 알맞은 뜻과 음은 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -13658,7 +13658,7 @@ window.QUIZ_BANK = {
         "꽃 화"
       ],
       "answer": "수풀 림",
-      "hint": "나무 목(木) 두 그루가 나란히 서서 우거진 '수풀 림(林)'이에요!",
+      "hint": "나무(木)가 두 그루 나란히 있어요. 나무가 여럿 모여 우거진 곳을 떠올려 보세요.",
       "ttsKo": "[7급] 한자 '林'의 알맞은 뜻과 음은 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -13681,7 +13681,7 @@ window.QUIZ_BANK = {
         "심을 식"
       ],
       "answer": "풀 초",
-      "hint": "새싹(艹)이 일찍(早) 돋아나는 초록 '풀 초(草)'예요!",
+      "hint": "새싹(艹)이 일찍(早) 돋는 모습이에요. 들판에 자라는 초록색 식물을 떠올려 보세요.",
       "ttsKo": "[7급] 한자 '草'의 알맞은 뜻과 음은 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -13704,7 +13704,7 @@ window.QUIZ_BANK = {
         "수풀 림"
       ],
       "answer": "꽃 화",
-      "hint": "풀(艹)이 아름답게 변하여(化) 피어난 '꽃 화(花)'예요!",
+      "hint": "풀(艹)이 모습을 바꾸어(化) 피어난 것이에요. '화분', '화단'에 들어가는 글자예요.",
       "ttsKo": "[7급] 한자 '花'의 알맞은 뜻과 음은 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -13727,7 +13727,7 @@ window.QUIZ_BANK = {
         "열 십"
       ],
       "answer": "일백 백",
-      "hint": "열(十)이 열 번 모인 숫자 100, '일백 백(百)'이에요!",
+      "hint": "十이 열 번 모인 수를 나타내요. 그 수를 한자식으로 읽어 보세요.",
       "ttsKo": "[7급] 한자 '百'의 알맞은 뜻과 음은 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -13750,7 +13750,7 @@ window.QUIZ_BANK = {
         "열 십"
       ],
       "answer": "일천 천",
-      "hint": "백(百)이 열 번 모인 숫자 1,000, '일천 천(千)'이에요!",
+      "hint": "百이 열 번 모인 수를 나타내요. 그 수를 한자식으로 읽어 보세요.",
       "ttsKo": "[7급] 한자 '千'의 알맞은 뜻과 음은 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -13823,7 +13823,7 @@ window.QUIZ_BANK = {
         "화초"
       ],
       "answer": "식물",
-      "hint": "심을 식(植) + 물건 물(物) = '식물(植物)'이에요!",
+      "hint": "앞 글자 植의 음과 뒤 글자 物의 음을 이어 읽어 보세요. 땅에 뿌리를 내리고 자라는 생물이에요.",
       "ttsKo": "나무와 풀을 심고 가꾸는 생물을 뜻하는 '植物'은 어떻게 읽을까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -13847,7 +13847,7 @@ window.QUIZ_BANK = {
         "빛 색"
       ],
       "answer": "저녁 석",
-      "hint": "달(月)이 막 떠오르기 시작하는 '저녁 석(夕)'! 추석(秋夕)에 쓰여요.",
+      "hint": "달(月)이 반쯤만 보이는 모습이에요. '추석'의 뒤 글자로, 해가 진 뒤의 때를 뜻해요.",
       "ttsKo": "해가 지는 저녁 무렵을 뜻하는 '夕'의 뜻과 음은 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -13870,7 +13870,7 @@ window.QUIZ_BANK = {
         "손 수"
       ],
       "answer": "입 구",
-      "hint": "말하고 밥을 먹는 입 모양을 그대로 본뜬 '입 구(口)'예요!",
+      "hint": "말하고 밥을 먹는 몸의 부분을 네모로 그렸어요. '입구', '식구'의 끝 글자와 같아요.",
       "ttsKo": "[7급] 한자 '口'의 알맞은 뜻과 음은 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -13893,7 +13893,7 @@ window.QUIZ_BANK = {
         "힘 력"
       ],
       "answer": "마음 심",
-      "hint": "가슴속에서 콩닥콩닥 뛰는 심장과 생각을 본뜬 '마음 심(心)'이에요!",
+      "hint": "가슴속에서 뛰는 심장 모양을 본떴어요. 기쁨이나 슬픔을 느끼는 곳을 떠올려 보세요.",
       "ttsKo": "[7급] 한자 '心'의 알맞은 뜻과 음은 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -13916,7 +13916,7 @@ window.QUIZ_BANK = {
         "주인 주"
       ],
       "answer": "할아비 조",
-      "hint": "할아버지와 조상님을 뜻하는 '할아비 조(祖)'! 조부모에 쓰여요.",
+      "hint": "'조상', '조부모'의 앞 글자예요. 아버지의 아버지를 옛말로 무엇이라 했는지 생각해 보세요.",
       "ttsKo": "[7급] 한자 '祖'의 알맞은 뜻과 음은 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -13939,7 +13939,7 @@ window.QUIZ_BANK = {
         "긴 장"
       ],
       "answer": "늙을 로",
-      "hint": "지팡이를 짚은 어르신의 모습인 '늙을 로(老)'! 노인·경로에 쓰여요.",
+      "hint": "지팡이를 짚은 어르신의 모습이에요. '노인', '경로당'에 들어가는 글자예요.",
       "ttsKo": "[7급] 한자 '老'의 알맞은 뜻과 음은 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -13962,7 +13962,7 @@ window.QUIZ_BANK = {
         "마을 리"
       ],
       "answer": "주인 주",
-      "hint": "촛대 위 불꽃처럼 중심이 되는 '주인 주(主)'예요!",
+      "hint": "촛대 위 불꽃처럼 중심이 되는 사람을 뜻해요. 물건을 가진 사람을 무엇이라 하는지 떠올려 보세요.",
       "ttsKo": "[7급] 한자 '主'의 알맞은 뜻과 음은 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -13985,7 +13985,7 @@ window.QUIZ_BANK = {
         "집 가"
       ],
       "answer": "마을 촌",
-      "hint": "나무(木)가 모여 있는 정겨운 시골 '마을 촌(村)'이에요!",
+      "hint": "나무(木)가 모여 있는 시골을 뜻해요. '농촌', '어촌'의 끝 글자예요.",
       "ttsKo": "[7급] 한자 '村'의 알맞은 뜻과 음은 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -14008,7 +14008,7 @@ window.QUIZ_BANK = {
         "오를 등"
       ],
       "answer": "들 입",
-      "hint": "안으로 쏙 들어가는 모양의 '들 입(入)'! 입구·입학에 쓰여요.",
+      "hint": "안으로 쏙 들어가는 모양이에요. '입구', '입학'의 앞 글자예요.",
       "ttsKo": "[7급] 한자 '入'의 알맞은 뜻과 음은 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -14031,7 +14031,7 @@ window.QUIZ_BANK = {
         "메 산"
       ],
       "answer": "날 출",
-      "hint": "새싹이 땅 밖으로 솟아 나오는 '날 출(出)'! 출구·출발에 쓰여요.",
+      "hint": "새싹이 땅 위로 솟아 나오는 모양이에요. '출구', '출발'의 앞 글자예요.",
       "ttsKo": "[7급] 한자 '出'의 알맞은 뜻과 음은 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -14054,7 +14054,7 @@ window.QUIZ_BANK = {
         "쉴 휴"
       ],
       "answer": "올 래",
-      "hint": "이쪽으로 다가오는 '올 래(來/내)'! 미래·내일(來日)에 쓰여요.",
+      "hint": "이쪽으로 다가온다는 뜻이에요. '미래', '내일'에 들어가는 글자예요.",
       "ttsKo": "[7급] 한자 '來'의 알맞은 뜻과 음은 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -14077,7 +14077,7 @@ window.QUIZ_BANK = {
         "움직일 동"
       ],
       "answer": "오를 등",
-      "hint": "두 발로 높은 곳에 올라가는 '오를 등(登)'! 등산(登山)에 쓰여요.",
+      "hint": "두 발로 높은 곳에 올라가는 모습이에요. 산에 올라가는 운동 '○산'을 떠올려 보세요.",
       "ttsKo": "[7급] 한자 '登'의 알맞은 뜻과 음은 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -14100,7 +14100,7 @@ window.QUIZ_BANK = {
         "살 주"
       ],
       "answer": "쉴 휴",
-      "hint": "사람(亻)이 나무(木) 그늘에 기대어 편히 쉬는 '쉴 휴(休)'예요!",
+      "hint": "사람(亻)이 나무(木) 그늘에 기대어 있는 모습이에요. 그늘에서 무엇을 하는지 생각해 보세요.",
       "ttsKo": "[7급] 한자 '休'의 알맞은 뜻과 음은 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -14147,7 +14147,7 @@ window.QUIZ_BANK = {
         "산천"
       ],
       "answer": "등산",
-      "hint": "오를 등(登) + 메 산(山) = 산에 오르는 '등산'이에요!",
+      "hint": "앞 글자 登의 음과 뒤 글자 山의 음을 차례로 이어 읽어 보세요.",
       "ttsKo": "산에 오르는 운동을 뜻하는 한자어 '登山'은 어떻게 읽을까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -14171,7 +14171,7 @@ window.QUIZ_BANK = {
         "생일"
       ],
       "answer": "휴일",
-      "hint": "쉴 휴(休) + 날 일(日) = 편히 쉬는 날 '휴일'이에요!",
+      "hint": "앞 글자 休의 음과 뒤 글자 日의 음을 차례로 이어 읽어 보세요.",
       "ttsKo": "학교나 일을 쉬는 날을 뜻하는 '休日'은 어떻게 읽을까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -14195,7 +14195,7 @@ window.QUIZ_BANK = {
         "고을 읍"
       ],
       "answer": "살 주",
-      "hint": "사람(亻)이 머물러 사는 '살 주(住)' + '바 소(所)' = 주소예요!",
+      "hint": "사람(亻)이 한곳에 머무르는 모습이에요. 주소는 어디에 머무르며 지내는지를 적은 것이에요.",
       "ttsKo": "사람이 살고 있는 집의 위치를 적은 '住所(주소)'에서 '住'의 뜻과 음은?",
       "ttsEn": "",
       "hanjaChars": [
@@ -14244,7 +14244,7 @@ window.QUIZ_BANK = {
         "지아비 부"
       ],
       "answer": "목숨 명",
-      "hint": "날 생(生) + 목숨 명(命) = 소중한 '생명'이에요!",
+      "hint": "생명은 살아 있게 하는 힘을 뜻해요. 生 뒤에 오는 글자의 뜻을 떠올려 보세요.",
       "ttsKo": "소중한 목숨과 생명을 뜻하는 '生命(생명)'에서 '命'의 뜻과 음은?",
       "ttsEn": "",
       "hanjaChars": [
@@ -14268,7 +14268,7 @@ window.QUIZ_BANK = {
         "글월 문"
       ],
       "answer": "노래 가",
-      "hint": "입을 크게 벌려 신나게 부르는 '노래 가(歌)'! 동요·국가(國歌)에 쓰여요.",
+      "hint": "입을 크게 벌려 부르는 것을 뜻해요. '동요', '애국가'를 부르는 모습을 떠올려 보세요.",
       "ttsKo": "[7급] 한자 '歌'의 알맞은 뜻과 음은 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -14291,7 +14291,7 @@ window.QUIZ_BANK = {
         "종이 지"
       ],
       "answer": "글월 문",
-      "hint": "무늬와 글을 뜻하는 '글월 문(文)'! 문자·국문에 쓰여요.",
+      "hint": "무늬와 글을 뜻하는 글자예요. '문자', '문장'의 앞 글자예요.",
       "ttsKo": "[7급] 한자 '文'의 알맞은 뜻과 음은 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -14314,7 +14314,7 @@ window.QUIZ_BANK = {
         "글월 문"
       ],
       "answer": "글자 자",
-      "hint": "집(宀) 안에서 아이(子)에게 가르치는 '글자 자(字)'예요!",
+      "hint": "지붕(宀) 아래에서 아이(子)에게 가르치는 것이에요. '한자', '숫자'의 끝 글자예요.",
       "ttsKo": "[7급] 한자 '字'의 알맞은 뜻과 음은 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -14337,7 +14337,7 @@ window.QUIZ_BANK = {
         "노래 가"
       ],
       "answer": "말씀 어",
-      "hint": "우리가 쓰는 국어(國語)·영어·언어에 들어가는 '말씀 어(語)'예요!",
+      "hint": "'국어', '영어', '언어'의 끝 글자예요. 사람이 생각을 나타내는 소리를 떠올려 보세요.",
       "ttsKo": "[7급] 한자 '語'의 알맞은 뜻과 음은 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -14360,7 +14360,7 @@ window.QUIZ_BANK = {
         "들을 문"
       ],
       "answer": "물을 문",
-      "hint": "문(門) 입구(口)에서 길을 물어보는 '물을 문(問)'! 질문·문제에 쓰여요.",
+      "hint": "문(門) 앞에서 입(口)을 열어 무언가를 알아보는 모습이에요. '질문', '문제'에 들어가는 글자예요.",
       "ttsKo": "[7급] 한자 '問'의 알맞은 뜻과 음은 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -14383,7 +14383,7 @@ window.QUIZ_BANK = {
         "셈 산"
       ],
       "answer": "셈 수",
-      "hint": "숫자를 세고 계산하는 수학(數學)의 '셈 수(數)'예요!",
+      "hint": "'수학', '숫자'에 들어가는 글자예요. 수를 세고 계산하는 일을 떠올려 보세요.",
       "ttsKo": "[7급] 한자 '數'의 알맞은 뜻과 음은 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -14406,7 +14406,7 @@ window.QUIZ_BANK = {
         "기 기"
       ],
       "answer": "종이 지",
-      "hint": "글씨를 쓰고 색종이를 접는 '종이 지(紙)'! 편지·도화지에 쓰여요.",
+      "hint": "실(糸)과 관계있는 재료로 만든 것이에요. '편지', '도화지'의 끝 글자예요.",
       "ttsKo": "[7급] 한자 '紙'의 알맞은 뜻과 음은 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -14429,7 +14429,7 @@ window.QUIZ_BANK = {
         "모 방"
       ],
       "answer": "기 기",
-      "hint": "바람에 펄럭이는 태극기·국기(國旗)의 '기 기(旗)'예요!",
+      "hint": "바람에 펄럭이는 '태극기', '국기'의 끝 글자예요. 뜻과 음이 같은 글자예요.",
       "ttsKo": "[7급] 한자 '旗'의 알맞은 뜻과 음은 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -14452,7 +14452,7 @@ window.QUIZ_BANK = {
         "겨울 동"
       ],
       "answer": "한가지 동",
-      "hint": "모두가 하나처럼 같다는 뜻의 '한가지 동(同)'! 동시·협동에 쓰여요.",
+      "hint": "모두 하나처럼 같다는 뜻이에요. '동시', '협동'에 들어가는 글자예요.",
       "ttsKo": "[7급] 한자 '同'의 알맞은 뜻과 음은 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -14475,7 +14475,7 @@ window.QUIZ_BANK = {
         "긴 장"
       ],
       "answer": "무거울 중",
-      "hint": "짐이 묵직하고 소중하다는 뜻의 '무거울 중(重)'! 체중·중요에 쓰여요.",
+      "hint": "짐이 묵직하다는 뜻이에요. '체중', '중요'에 들어가는 글자예요.",
       "ttsKo": "[7급] 한자 '重'의 알맞은 뜻과 음은 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -14498,7 +14498,7 @@ window.QUIZ_BANK = {
         "바 소"
       ],
       "answer": "편할 편",
-      "hint": "쓰기 쉽고 편리하다는 뜻의 '편할 편(便)'! 편리·우편에 쓰여요.",
+      "hint": "쓰기 쉽고 좋다는 뜻이에요. '편리', '불편'에 들어가는 글자예요.",
       "ttsKo": "[7급] 한자 '便'의 알맞은 뜻과 음은 무엇일까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -14593,7 +14593,7 @@ window.QUIZ_BANK = {
         "양육"
       ],
       "answer": "교육",
-      "hint": "가르칠 교(敎) + 기를 육(育) = 가르치고 기르는 '교육'이에요!",
+      "hint": "앞 글자 敎의 음과 뒤 글자 育의 음을 차례로 이어 읽어 보세요.",
       "ttsKo": "어린이를 바르게 가르치고 기른다는 뜻의 '敎育'은 어떻게 읽을까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -14617,7 +14617,7 @@ window.QUIZ_BANK = {
         "자립"
       ],
       "answer": "자연",
-      "hint": "스스로 자(自) + 그럴 연(然) = 스스로 그러한 '자연'이에요!",
+      "hint": "앞 글자 自의 음과 뒤 글자 然의 음을 차례로 이어 읽어 보세요.",
       "ttsKo": "사람이 꾸미지 않은 그대로의 산과 바다·숲을 뜻하는 '自然'은 어떻게 읽을까요?",
       "ttsEn": "",
       "hanjaChars": [
@@ -14665,7 +14665,7 @@ window.QUIZ_BANK = {
         "6획"
       ],
       "answer": "4획",
-      "hint": "위 점(1) → 가로획(2) → 왼쪽 아래 삐침(3) → 오른쪽 아래 파임(4)으로 총 4획이에요!",
+      "hint": "보기 옆 괄호에 쓰는 순서가 나와 있어요. 점과 획을 하나씩 짚으며 세어 보세요.",
       "ttsKo": "'글월 문(文)' 한자는 모두 몇 획으로 쓸까요? (점 · 가로 · 왼쪽 삐침 · 오른쪽 파임)",
       "ttsEn": "",
       "hanjaChars": [
