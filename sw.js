@@ -60,6 +60,7 @@ const APP_SHELL_FILES = [
   "./data/hanja_strokes.js",
   "./js/audio.js",
   "./js/game.js",
+  "./js/visual_aids.js",
   "./icons/favicon-32.png",
   "./icons/apple-touch-icon.png",
   "./icons/icon-192.png",
