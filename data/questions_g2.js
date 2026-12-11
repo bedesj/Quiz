@@ -1,4 +1,4 @@
-// 2학년 1·2학기 단원과 문제 (생성해서 넣은 고정 자료). data/questions_g1b.js 다음, js/game.js 앞에 불러온다.
+// 2학년 1·2학기 단원과 문제 (생성해서 넣은 고정 자료). data/questions_g1b.js 다음, js/core.js 앞에 불러온다.
 (function () {
   var UNITS = {
  "math": [

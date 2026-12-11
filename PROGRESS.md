@@ -2,14 +2,14 @@
 
 > 새 대화에서 이어서 작업할 때는 **「PROGRESS.md 읽고 이어서 해 줘」**라고 입력하면 됩니다.
 
-기준: `main` 브랜치, 캐시 `v49`. 게임 규칙은 `game.md`, 학습 내용 순서는 `단계별_내용_순서.md`를 봅니다.
+기준: `main` 브랜치, 캐시 `v50`. 게임 규칙은 `game.md`, 학습 내용 순서는 `단계별_내용_순서.md`를 봅니다.
 
 ## 1. 작업 원칙
 
 - 저장소에 이미 있는 것은 그대로 두고, 요청한 범위만 고칩니다.
 - 수정은 **미리보기(화면 캡처 · 바뀌는 파일 · 주의점) → 승인 → 올리기** 순서로 합니다.
 - 파일을 바꾸면 `sw.js`의 `shell-vN`, `runtime-vN`을 올리고, 새 data 파일은 `APP_SHELL_FILES`와 `index.html`에 추가합니다.
-- 파일을 옮기거나 나누는 정리는 `node tests/snapshot.mjs`와 `node tests/smoke.mjs`가 모두 통과해야 합니다(`tests/README.md`).
+- 파일을 옮기거나 나누는 정리는 `node tests/snapshot.mjs`, `node tests/names.mjs`, `node tests/smoke.mjs`가 모두 통과해야 합니다(`tests/README.md`). `js/` 파일끼리 함수를 주고받는 방법은 `js/README.md`에 있습니다.
 
 ## 2. 완료한 작업
 
@@ -46,7 +46,8 @@
 | `7d59fbb` | 앱 설명(`manifest.json`, `index.html`)을 "미취학~초등 6학년 7과목"으로 바꿈 |
 | `3a39b9f` | 국어 보충 3문제 수정: `bs_k5_115` 문장 다듬기, `bs_kd1_125`·`bs_kk1_119` 정답으로도 볼 수 있던 보기 교체 |
 | `62e97d8` | 국어 보충 4문제 다듬기: `bs_kc1_117`·`bs_kd1_126` 헷갈리던 오답 보기 교체, `bs_kc2_120` 정답 문장 다듬기, `bs_kk5_105` 정답·힌트를 글에서 추론 가능한 내용으로 수정 |
-| `f506d91` | `data/questions.js`(14,902줄)를 8개 파일로 나눔: `curriculum_g1a.js`(과목·단원 설정), `hanja_list.js`(한자 글자 목록), `questions_g1a_{math,korean,english,creative,hanja}.js`(1-1 문제, 한 줄에 하나), `math_generator.js`, `grade_stages.js`. 이름·동작 그대로(스냅샷 테스트로 확인), 테스트 `tests/` 추가 |
+| `f506d91` | `data/questions.js`(14,902줄)를 9개 파일로 나눔: `curriculum_g1a.js`(과목·단원 설정), `hanja_list.js`(한자 글자 목록), `questions_g1a_{math,korean,english,creative,hanja}.js`(1-1 문제, 한 줄에 하나), `math_generator.js`, `grade_stages.js`. 이름·동작 그대로(스냅샷 테스트로 확인), 테스트 `tests/` 추가 |
+| `PENDING` | `js/game.js`(8,015줄)를 15개 파일로 나눔(`js/README.md`). 함수 215개 본문은 글자 그대로(여러 파일이 바꾸는 값 6개만 `G.이름`으로), 이름 검사·넓힌 스모크 테스트 추가, 캐시 v50 |
 
 ### 각성 기능
 | 커밋 | 내용 |
@@ -113,7 +114,7 @@
 
 ## 4. 검증 방법 (올리기 전)
 
-1. `node --check` (game.js, data 파일, sw.js), 보기 4개 · 정답 1개 · 겹치는 문제 0
+1. `node --check` (js/*.js, data 파일, sw.js), 보기 4개 · 정답 1개 · 겹치는 문제 0
 2. 수학은 문제 문장을 따로 다시 풀어 정답과 대조
 3. 정답을 가린 검토(고른 보기는 번호가 아니라 글자로 기록), 힌트는 정답 문자열 포함 0 · 같은 힌트 0(같은 유형 문제끼리 같은 설명은 허용, 겹침을 피하려고 의미 없는 꼬리말을 붙이지 않음)
 4. 화면: 1280×720, 844×390, 390×844에서 그림 문제를 모두 그려 넘침 · 잘림 · 겹침 0

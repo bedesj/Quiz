@@ -1,5 +1,5 @@
 // 미취학 1·2 단계의 단원과 문제 + 단계별 단원 보기
-// (이 파일의 문제 목록은 생성해서 넣은 고정 자료다. data/grade_stages.js 다음, js/game.js 앞에 불러온다.)
+// (이 파일의 문제 목록은 생성해서 넣은 고정 자료다. data/grade_stages.js 다음, js/core.js 앞에 불러온다.)
 (function () {
   var PRE_UNITS = {
  "math": [
