@@ -18,6 +18,8 @@ const APP_SHELL_FILES = [
   "./data/evolutions.js",
   "./data/special_forms.js",
   "./data/questions.js",
+  "./data/math_generator.js",
+  "./data/grade_stages.js",
   "./data/questions_g1a_extra.js",
   "./data/questions_basics.js",
   "./data/questions_basics_math.js",
