@@ -60,6 +60,7 @@ const APP_SHELL_FILES = [
   "./data/hanja_strokes.js",
   "./js/audio.js",
   "./js/game.js",
+  "./js/save.js",
   "./js/learning.js",
   "./js/images.js",
   "./js/partner_forms.js",
