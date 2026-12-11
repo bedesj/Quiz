@@ -17,6 +17,8 @@ const APP_SHELL_FILES = [
   "./data/pokemon.js",
   "./data/evolutions.js",
   "./data/special_forms.js",
+  "./data/curriculum_g1a.js",
+  "./data/hanja_list.js",
   "./data/questions.js",
   "./data/math_generator.js",
   "./data/grade_stages.js",
