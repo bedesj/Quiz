@@ -46,7 +46,7 @@
 | `7d59fbb` | 앱 설명(`manifest.json`, `index.html`)을 "미취학~초등 6학년 7과목"으로 바꿈 |
 | `3a39b9f` | 국어 보충 3문제 수정: `bs_k5_115` 문장 다듬기, `bs_kd1_125`·`bs_kk1_119` 정답으로도 볼 수 있던 보기 교체 |
 | `62e97d8` | 국어 보충 4문제 다듬기: `bs_kc1_117`·`bs_kd1_126` 헷갈리던 오답 보기 교체, `bs_kc2_120` 정답 문장 다듬기, `bs_kk5_105` 정답·힌트를 글에서 추론 가능한 내용으로 수정 |
-| `PENDING` | `data/questions.js`(14,902줄)를 8개 파일로 나눔: `curriculum_g1a.js`(과목·단원 설정), `hanja_list.js`(한자 글자 목록), `questions_g1a_{math,korean,english,creative,hanja}.js`(1-1 문제, 한 줄에 하나), `math_generator.js`, `grade_stages.js`. 이름·동작 그대로(스냅샷 테스트로 확인), 테스트 `tests/` 추가 |
+| `f506d91` | `data/questions.js`(14,902줄)를 8개 파일로 나눔: `curriculum_g1a.js`(과목·단원 설정), `hanja_list.js`(한자 글자 목록), `questions_g1a_{math,korean,english,creative,hanja}.js`(1-1 문제, 한 줄에 하나), `math_generator.js`, `grade_stages.js`. 이름·동작 그대로(스냅샷 테스트로 확인), 테스트 `tests/` 추가 |
 
 ### 각성 기능
 | 커밋 | 내용 |
