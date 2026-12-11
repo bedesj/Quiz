@@ -1,0 +1,13 @@
+{
+  "name": "poke-quiz-tests",
+  "private": true,
+  "description": "테스트 전용 도구. 앱은 이 패키지 없이 그대로 돌아간다.",
+  "type": "module",
+  "scripts": {
+    "test": "node snapshot.mjs && node names.mjs && node smoke.mjs"
+  },
+  "devDependencies": {
+    "acorn": "8.14.0",
+    "eslint-scope": "7.2.2"
+  }
+}
