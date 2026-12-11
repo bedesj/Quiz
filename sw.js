@@ -61,6 +61,7 @@ const APP_SHELL_FILES = [
   "./js/audio.js",
   "./js/game.js",
   "./js/visual_aids.js",
+  "./js/inputs.js",
   "./icons/favicon-32.png",
   "./icons/apple-touch-icon.png",
   "./icons/icon-192.png",
