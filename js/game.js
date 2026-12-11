@@ -1,6 +1,7 @@
 // 포켓몬 퀴즈 대모험 - 메인 게임 엔진
 // (포켓몬 애니메이션 오픈형 시작 화면 · 원형 출석 도장 모달 · 과목별 단원 학습 수준 화면 · 4열 성취도 대시보드 · HOME 3D & 3D 뷰어 · 동적 SVG 교구)
 (function () {
+  var G = window.PokeQuizInternal = {};
   var LEGACY_STORAGE_KEY = "poke_quiz_save_v1";
   var STORAGE_KEY = "poke_quiz_save_v2";
   var DEX_PAGE_CHUNK = 120;
@@ -167,11 +168,11 @@
   var POKESPRITE_SLUGS = {};
   var POKEAPI_SPRITE_CACHE = {};
   var DATA_URI_CACHE = {};
-  var fetchBridgeFailures = 0;
-  var imageReqSeq = 0;
-  var modelViewerCallbacks = [];
-  var deferredInstallPrompt = null;
-  var swRegistrationState = "idle";
+  G.fetchBridgeFailures = 0;
+  G.imageReqSeq = 0;
+  G.modelViewerCallbacks = [];
+  G.deferredInstallPrompt = null;
+  G.swRegistrationState = "idle";
 
   var field = {
     canvas: null,
@@ -1888,7 +1889,7 @@
 
   function applySpecialFormImage(imgEl, basePoke, formObj, useShiny, isBack) {
     if (!imgEl || !basePoke || !formObj) return;
-    var reqId = String(++imageReqSeq);
+    var reqId = String(++G.imageReqSeq);
     imgEl.referrerPolicy = "no-referrer";
     imgEl.dataset.reqId = reqId;
     imgEl.dataset.pokeId = String(formObj.pokeapiId || basePoke.id);
@@ -1994,7 +1995,7 @@
 
   function applyPartnerBackImage(imgEl, pokemon, useShiny) {
     if (!imgEl || !pokemon) return;
-    var reqId = String(++imageReqSeq);
+    var reqId = String(++G.imageReqSeq);
     imgEl.referrerPolicy = "no-referrer";
     imgEl.dataset.reqId = reqId;
     imgEl.dataset.pokeId = String(pokemon.id);
@@ -2320,7 +2321,7 @@
 
   function applyPokemonImage(imgEl, pokemon, useShiny) {
     if (!imgEl || !pokemon) return;
-    var reqId = String(++imageReqSeq);
+    var reqId = String(++G.imageReqSeq);
     var isBattleImg = imgEl.id === "battle-pokemon-img";
     var cacheKey = pokemon.id + (useShiny ? "_s" : "_n");
     imgEl.referrerPolicy = "no-referrer";
@@ -2380,7 +2381,7 @@
       }
 
       if (
-        (netState.consecutiveTotalFailures >= 6 || (netState.jsdelivr === "blocked" && netState.rawGitHub === "blocked" && fetchBridgeFailures >= 3)) &&
+        (netState.consecutiveTotalFailures >= 6 || (netState.jsdelivr === "blocked" && netState.rawGitHub === "blocked" && G.fetchBridgeFailures >= 3)) &&
         netState.rawGitHub !== "ok" &&
         netState.jsdelivr !== "ok" &&
         netState.pokeApi !== "ok"
@@ -2452,7 +2453,7 @@
           return;
         }
 
-        if (fetchBridgeFailures < 3 && typeof window.fetch === "function" && candidates.length > 0) {
+        if (G.fetchBridgeFailures < 3 && typeof window.fetch === "function" && candidates.length > 0) {
           var bridgeUrl = candidates[0];
           for (var cIdx = 0; cIdx < candidates.length; cIdx++) {
             if (candidates[cIdx].indexOf("cdn.jsdelivr.net") !== -1 || candidates[cIdx].indexOf("unpkg.com") !== -1) {
@@ -2464,7 +2465,7 @@
             if (imgEl.dataset.reqId !== reqId) return;
             if (dataUri) {
               DATA_URI_CACHE[cacheKey] = dataUri;
-              fetchBridgeFailures = 0;
+              G.fetchBridgeFailures = 0;
               netState.consecutiveTotalFailures = 0;
               imgEl.dataset.usingFallback = "0";
               imgEl.src = dataUri;
@@ -2472,7 +2473,7 @@
               if (isBattleImg) setBattleSpinnerVisible(false);
               return;
             }
-            fetchBridgeFailures += 1;
+            G.fetchBridgeFailures += 1;
             netState.consecutiveTotalFailures += 1;
             finishWithFallbackSvg(imgEl, pokemon, useShiny, reqId, isBattleImg);
           });
@@ -2633,7 +2634,7 @@
       cb(false);
       return;
     }
-    modelViewerCallbacks.push(cb);
+    G.modelViewerCallbacks.push(cb);
     if (modalState.viewerLoadState === "loading") return;
     modalState.viewerLoadState = "loading";
 
@@ -2642,8 +2643,8 @@
       if (settled) return;
       settled = true;
       modalState.viewerLoadState = ok ? "ready" : "failed";
-      var list = modelViewerCallbacks.slice();
-      modelViewerCallbacks = [];
+      var list = G.modelViewerCallbacks.slice();
+      G.modelViewerCallbacks = [];
       for (var i = 0; i < list.length; i++) list[i](ok);
     }
 
@@ -3542,7 +3543,7 @@
     if (state.screen === "level") renderLevelScreen();
   }
 
-  var activeHanjaGradeTab = "all";
+  G.activeHanjaGradeTab = "all";
 
   function openKnownHanjaModal() {
     window.SoundFX.click();
@@ -3552,9 +3553,9 @@
 
   function renderKnownHanjaGrid() {
     var allList = window.HANJA_150_LIST || window.HANJA_50_LIST || [];
-    var list = activeHanjaGradeTab === "all"
+    var list = G.activeHanjaGradeTab === "all"
       ? allList
-      : allList.filter(function (it) { return it.grade === activeHanjaGradeTab; });
+      : allList.filter(function (it) { return it.grade === G.activeHanjaGradeTab; });
 
     var headline = document.getElementById("hanja-modal-headline");
     if (headline) {
@@ -3563,7 +3564,7 @@
 
     var tabBtns = document.querySelectorAll(".hanja-grade-tab");
     for (var t = 0; t < tabBtns.length; t++) {
-      tabBtns[t].classList.toggle("active", tabBtns[t].getAttribute("data-hgrade") === activeHanjaGradeTab);
+      tabBtns[t].classList.toggle("active", tabBtns[t].getAttribute("data-hgrade") === G.activeHanjaGradeTab);
     }
 
     var grid = document.getElementById("hanja-known-grid");
@@ -6790,7 +6791,7 @@
     var hTabs = document.querySelectorAll(".hanja-grade-tab");
     for (var ht = 0; ht < hTabs.length; ht++) {
       hTabs[ht].addEventListener("click", function () {
-        activeHanjaGradeTab = this.getAttribute("data-hgrade") || "all";
+        G.activeHanjaGradeTab = this.getAttribute("data-hgrade") || "all";
         window.SoundFX.click();
         renderKnownHanjaGrid();
       });
@@ -6799,9 +6800,9 @@
     if (btnHanjaBulk) {
       btnHanjaBulk.addEventListener("click", function () {
         var allList = window.HANJA_150_LIST || window.HANJA_50_LIST || [];
-        var sub = activeHanjaGradeTab === "all"
+        var sub = G.activeHanjaGradeTab === "all"
           ? allList
-          : allList.filter(function (it) { return it.grade === activeHanjaGradeTab; });
+          : allList.filter(function (it) { return it.grade === G.activeHanjaGradeTab; });
         var allSelected = sub.length > 0 && sub.every(function (it) { return state.knownHanja.indexOf(it.ch) !== -1; });
         for (var k = 0; k < sub.length; k++) {
           var ch = sub[k].ch;
@@ -6893,7 +6894,7 @@
     if (btnInstallPwa) {
       btnInstallPwa.addEventListener("click", function () {
         window.SoundFX.click();
-        if (deferredInstallPrompt) {
+        if (G.deferredInstallPrompt) {
           triggerNativePwaInstall();
         } else {
           openPwaInstallModal();
@@ -7316,11 +7317,11 @@
         btn.classList.add("hidden");
       } else {
         btn.classList.remove("hidden");
-        btn.textContent = deferredInstallPrompt ? "📲 앱 바로 설치" : "📲 앱 설치";
+        btn.textContent = G.deferredInstallPrompt ? "📲 앱 바로 설치" : "📲 앱 설치";
       }
     }
     if (nativeBtn) {
-      nativeBtn.classList.toggle("hidden", !deferredInstallPrompt);
+      nativeBtn.classList.toggle("hidden", !G.deferredInstallPrompt);
     }
   }
 
@@ -7336,12 +7337,12 @@
   }
 
   function triggerNativePwaInstall() {
-    if (!deferredInstallPrompt) {
+    if (!G.deferredInstallPrompt) {
       openPwaInstallModal();
       return;
     }
-    var promptEvent = deferredInstallPrompt;
-    deferredInstallPrompt = null;
+    var promptEvent = G.deferredInstallPrompt;
+    G.deferredInstallPrompt = null;
     try {
       promptEvent.prompt();
       if (promptEvent.userChoice && typeof promptEvent.userChoice.then === "function") {
@@ -7706,7 +7707,7 @@
       netState.rawGitHub = "unknown";
       netState.pokeApi = "unknown";
       netState.consecutiveTotalFailures = 0;
-      fetchBridgeFailures = 0;
+      G.fetchBridgeFailures = 0;
       syncOfflinePackUI();
       upgradeFallbackImagesInDom();
       if (offlinePackState.supported && offlinePackState.fastCount < 1025 && !offlinePackState.downloadingTier) {
@@ -7735,12 +7736,12 @@
 
     window.addEventListener("beforeinstallprompt", function (e) {
       e.preventDefault();
-      deferredInstallPrompt = e;
+      G.deferredInstallPrompt = e;
       syncPwaInstallButtonUI();
     });
 
     window.addEventListener("appinstalled", function () {
-      deferredInstallPrompt = null;
+      G.deferredInstallPrompt = null;
       syncPwaInstallButtonUI();
       closePwaInstallModal();
     });
@@ -7757,17 +7758,17 @@
         (proto === "https:" || host === "localhost" || /^127(?:\.\d+){3}$/.test(host))
       );
       if (canRegisterSw) {
-        swRegistrationState = "registering";
+        G.swRegistrationState = "registering";
         navigator.serviceWorker.register("./sw.js").then(function () {
-          swRegistrationState = "registered";
+          G.swRegistrationState = "registered";
         }).catch(function () {
-          swRegistrationState = "skipped";
+          G.swRegistrationState = "skipped";
         });
       } else {
-        swRegistrationState = "skipped";
+        G.swRegistrationState = "skipped";
       }
     } catch (e) {
-      swRegistrationState = "skipped";
+      G.swRegistrationState = "skipped";
     }
   }
 
@@ -7983,8 +7984,8 @@
     },
     getPwaState: function () {
       return {
-        swRegistrationState: swRegistrationState,
-        hasDeferredPrompt: !!deferredInstallPrompt,
+        swRegistrationState: G.swRegistrationState,
+        hasDeferredPrompt: !!G.deferredInstallPrompt,
         isStandalone: isRunningStandalonePwa()
       };
     },
