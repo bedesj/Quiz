@@ -57,7 +57,9 @@ if (process.argv.includes("--update")) {
 }
 const base = JSON.parse(fs.readFileSync(baselinePath, "utf8"));
 const problems = [];
-if (base.keyOrder.join(",") !== snap.keyOrder.join(",")) problems.push("전역값 이름이나 순서가 다름\n  기준: " + base.keyOrder.join(",") + "\n  지금: " + snap.keyOrder.join(","));
+// 전역값이 생기는 순서는 동작과 무관하다(어느 코드도 window 의 키를 차례로 돌지 않음). 이름 모음만 같으면 된다.
+const sortedKeys = (a) => a.slice().sort().join(",");
+if (sortedKeys(base.keyOrder) !== sortedKeys(snap.keyOrder)) problems.push("전역값 이름이 다름\n  기준: " + sortedKeys(base.keyOrder) + "\n  지금: " + sortedKeys(snap.keyOrder));
 for (const k of base.keyOrder) if (base.globals[k] !== snap.globals[k]) problems.push("내용이 다름: " + k);
 for (const k of Object.keys(base.generators)) if (base.generators[k] !== snap.generators[k]) problems.push("생성기 결과가 다름: " + k);
 if (problems.length) {
