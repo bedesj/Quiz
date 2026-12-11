@@ -61,6 +61,7 @@ const APP_SHELL_FILES = [
   "./js/audio.js",
   "./js/game.js",
   "./js/level_screen.js",
+  "./js/field.js",
   "./js/visual_aids.js",
   "./js/inputs.js",
   "./js/events.js",
