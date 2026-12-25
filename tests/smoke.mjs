@@ -11,7 +11,7 @@ import { createRequire } from "node:module";
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const require = createRequire(import.meta.url);
 const { chromium } = require("playwright");
-const TYPES = { ".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".json": "application/json", ".png": "image/png", ".svg": "image/svg+xml" };
+const TYPES = { ".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".json": "application/json", ".png": "image/png", ".svg": "image/svg+xml", ".mp3": "audio/mpeg" };
 const wantCoverage = process.argv.includes("--coverage");
 
 const server = http.createServer((req, res) => {
@@ -161,6 +161,26 @@ await step("창 열고 닫기", async () => {
   await click("btn-save-export-file"); await dl;
   await click("btn-save-now-device");
   await closeModals();
+});
+await step("배경 음악", async () => {
+  const cur = () => page.evaluate(() => window.PokeBGM && window.PokeBGM.currentName());
+  const waitFor = async (want, what) => {
+    for (let i = 0; i < 40; i++) { if ((await cur()) === want) return; await page.waitForTimeout(100); }
+    throw new Error(what + ": 곡이 " + (await cur()) + " (기대 " + want + ")");
+  };
+  await home(); await page.mouse.click(5, 5);
+  await waitFor("title", "타이틀");
+  await page.evaluate(() => { const G = window.PokeQuizGame; G.getState().regionId = "desert"; });
+  await click("btn-start-adventure");
+  const reg = await page.$('#screen-region [data-region="desert"]'); if (reg) await reg.click();
+  await waitFor("field_desert", "사막 필드");
+  await page.evaluate(() => window.PokeQuizGame.startTestBattleWithPokemon(25, false, "sea"));
+  await waitFor("battle_sea", "바다 배틀");
+  await click("btn-sound-toggle");
+  await waitFor(null, "소리 끔");
+  await click("btn-sound-toggle");
+  await waitFor("battle_sea", "소리 다시 켬");
+  await home();
 });
 let coverageLine = "";
 if (wantCoverage) {

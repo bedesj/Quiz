@@ -131,6 +131,10 @@
     isEnabled: function () {
       return enabled;
     },
+    // 배경 음악(js/bgm.js)이 같은 AudioContext를 쓰도록 내준다. 소리가 꺼져 있으면 null
+    getContext: function () {
+      return ensureContext();
+    },
     setVoiceMode: function (mode) {
       if (mode === "parent" || mode === "touch" || mode === "auto") {
         voiceMode = mode;

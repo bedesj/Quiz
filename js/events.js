@@ -42,7 +42,10 @@
 
   // ---------------- 이벤트 바인딩 ----------------
   function bindEvents() {
-    var unlockOnce = function () { window.SoundFX.unlock(); };
+    var unlockOnce = function () {
+      window.SoundFX.unlock();
+      if (window.PokeBGM) window.PokeBGM.refresh();
+    };
     window.addEventListener("pointerdown", unlockOnce, { passive: true });
     window.addEventListener("keydown", unlockOnce);
 

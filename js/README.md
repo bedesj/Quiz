@@ -5,6 +5,7 @@
 | 파일 | 맡는 일 |
 |---|---|
 | `audio.js` | 효과음, 문제 읽어 주기(TTS) |
+| `bgm.js` | 배경 음악: 화면·지역별 곡(`audio/bgm/`) 바꾸기, 반복, 음성 나올 때 음량 낮춤 |
 | `core.js` | 설정값, 공용 상태(`state`, `battle`, `field` 등), 단원·티어 맞추기, 문제 색인, 날짜·조사 같은 작은 도구 |
 | `save.js` | 저장·불러오기·백업(localStorage, IndexedDB) |
 | `learning.js` | 풀이 기록, 간격 복습, 오늘의 루틴 |

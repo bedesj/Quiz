@@ -67,6 +67,7 @@
     if (target) target.classList.add("active");
 
     updateTopBar();
+    if (window.PokeBGM) window.PokeBGM.setScene(screenName, state.regionId);
 
     if (screenName === "title") {
       renderTitleScreen();
@@ -115,6 +116,7 @@
   function toggleSoundMute() {
     state.soundOn = !state.soundOn;
     window.SoundFX.setEnabled(state.soundOn);
+    if (window.PokeBGM) window.PokeBGM.refresh();
     if (state.soundOn) window.SoundFX.click();
     saveState();
     updateTopBar();
